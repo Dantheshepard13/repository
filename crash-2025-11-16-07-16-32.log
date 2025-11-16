@@ -1,0 +1,2014 @@
+CRASH TIME: 2025-11-16 02:16:32
+Skyrim SSE v1.5.97
+CrashLoggerSSE v1-16-0-0 Oct  7 2025 06:54:42
+
+Unhandled exception "EXCEPTION_ACCESS_VIOLATION" at 0x7FFC05F477E7 LeoneDragonProject.dll+00677E7	mov dword ptr [rax+0x04], 0x03 |  C:\Code\Project-Classified\src\Events.cpp:899 RE::BSEventNotifyControl Events_Space::animEventHandler::HookedProcessEvent(RE::BSAnimationGraphEvent &,RE::BSTEventSource<RE::BSAnimationGraphEvent> *) [?HookedProcessEvent@animEventHandler@Events_Space@@AEAA?AW4BSEventNotifyControl@RE@@AEAUBSAnimationGraphEvent@4@PEAV?$BSTEventSource@UBSAnimationGraphEvent@RE@@@4@@Z])
+Exception Flags: 0x00000000 (Continuable)
+Number of Parameters: 2
+Exception Thread ID: 18100
+Access Violation: Tried to write memory at 0x000000000004
+
+PROCESS INFO:
+	Process ID: 20220
+	Crash Thread ID: 18100
+	Process Uptime: 00:19:32 (1172121ms)
+	Working Directory: D:\SteamLibrary\steamapps\common\Skyrim Special Edition
+	Command Line: "D:\SteamLibrary\steamapps\common\Skyrim Special Edition\\SkyrimSE.exe"
+	Executable MD5: 3f1b530e51986d490d6724a56775cd8a
+	Executable Size: 34769792 bytes
+	Executable Modified: 2023-05-04 02:22:14
+	Elevated: Yes
+
+SYSTEM SPECS:
+	OS: Microsoft Windows 10 Home v10.0.19045
+	CPU: AuthenticAMD AMD Ryzen 5 3500U with Radeon Vega Mobile Gfx  
+	CPU Cores: 8 logical, 4 physical, 1 packages
+	GPU #1: AMD Picasso/Raven 2 [Radeon Vega Series / Radeon Vega Mobile Series]
+	GPU #2: Microsoft Basic Render Driver
+	PHYSICAL MEMORY: 7.92 GB/9.92 GB
+	VIRTUAL MEMORY: 19.53 GB/131072.00 GB
+	PROCESS MEMORY: Working Set: 4120.48 MB, Private: 12849.35 MB, Peak: 7758.29 MB
+	PAGE FAULTS: 4690430 (Peak: 8135159808)
+	GPU MEMORY: 2.25/6.35 GB
+	print_sysinfo: completed in 7.2s (slow)
+
+PROBABLE CALL STACK:
+	[ 0] 0x7FFC05F477E7 LeoneDragonProject.dll+00677E7	mov dword ptr [rax+0x04], 0x03 |  C:\Code\Project-Classified\src\Events.cpp:899 RE::BSEventNotifyControl Events_Space::animEventHandler::HookedProcessEvent(RE::BSAnimationGraphEvent &,RE::BSTEventSource<RE::BSAnimationGraphEvent> *) [?HookedProcessEvent@animEventHandler@Events_Space@@AEAA?AW4BSEventNotifyControl@RE@@AEAUBSAnimationGraphEvent@4@PEAV?$BSTEventSource@UBSAnimationGraphEvent@RE@@@4@@Z]
+	[ 1] 0x7FFC050304B1   NPCSpellVariance.dll+00704B1	mov edi, eax |  C:\Code\NPC-Spell-Varaince-Unified\src\hook.cpp:4202 RE::BSEventNotifyControl hooks::animEventHandler::HookedProcessEvent(RE::BSAnimationGraphEvent &,RE::BSTEventSource<RE::BSAnimationGraphEvent> *) [?HookedProcessEvent@animEventHandler@hooks@@AEAA?AW4BSEventNotifyControl@RE@@AEAUBSAnimationGraphEvent@4@PEAV?$BSTEventSource@UBSAnimationGraphEvent@RE@@@4@@Z]
+	[ 2] 0x7FFC01A8D11F    ProjectGapClose.dll+003D11F	mov edi, eax |  C:\Code\ProjectGapClose\src\hook.cpp:446 RE::BSEventNotifyControl hooks::animEventHandler::HookedProcessEvent(RE::BSAnimationGraphEvent &,RE::BSTEventSource<RE::BSAnimationGraphEvent> *) [?HookedProcessEvent@animEventHandler@hooks@@AEAA?AW4BSEventNotifyControl@RE@@AEAUBSAnimationGraphEvent@4@PEAV?$BSTEventSource@UBSAnimationGraphEvent@RE@@@4@@Z]
+	[ 3] 0x7FFBFF371F7E                UND.dll+0051F7E	mov r14d, eax |  C:\Code\Ultimate-NPC-Dodging-PoiseBuild\src\hooks.cpp:122 RE::BSEventNotifyControl hooks::animEventHandler::HookedProcessEvent(RE::BSAnimationGraphEvent &,RE::BSTEventSource<RE::BSAnimationGraphEvent> *) [?HookedProcessEvent@animEventHandler@hooks@@AEAA?AW4BSEventNotifyControl@RE@@AEAUBSAnimationGraphEvent@4@PEAV?$BSTEventSource@UBSAnimationGraphEvent@RE@@@4@@Z]
+	[ 4] 0x7FF68A76B03A           SkyrimSE.exe+063B03A -> 37997+0x5A	mov rbx, [rsp+0x30]
+	[ 5] 0x7FF68A3D0565           SkyrimSE.exe+02A0565 -> 19637+0x175	mov ebp, eax
+	[ 6] 0x7FF68AC1FBB5           SkyrimSE.exe+0AEFBB5 -> 62643+0x85	nop
+	[ 7] 0x7FF68AC120D4           SkyrimSE.exe+0AE20D4 -> 62416+0x174	add rbx, 0x08
+	[ 8] 0x7FF68A621198           SkyrimSE.exe+04F1198 -> 32155+0x58	mov bl, 0x01
+	[ 9] 0x7FF68A3D416B           SkyrimSE.exe+02A416B -> 19729+0x9B	mov [rsp+0x48], rsi
+	[10] 0x7FF68A811A09           SkyrimSE.exe+06E1A09 -> 40436+0x79	mov rdx, rbx
+	[11] 0x7FF68AD62A81           SkyrimSE.exe+0C32A81 -> 68010+0xD1	mov ecx, [rbx+0x0C]
+	[12] 0x7FF68AD64C48           SkyrimSE.exe+0C34C48 -> 68058+0x318	mov r15d, eax
+	[13] 0x7FF68AD3D6BD           SkyrimSE.exe+0C0D6BD -> 67147+0x3D	mov rcx, [0x00007FF68D09B9D8]
+	[14] 0x7FFC7B797374           KERNEL32.DLL+0017374
+	[15] 0x7FFC7CFDCC91              ntdll.dll+004CC91
+
+REGISTERS:
+	RAX 0x0                (size_t) [0]
+	RCX 0x7FFC05F949D0     (void* -> LeoneDragonProject.dll+00B49D0	add [rax], al |  DovahAI_Space::DovahAI `static DovahAI_Space::DovahAI * DovahAI_Space::DovahAI::GetSingleton(void)'::`2'::avInterface [?avInterface@?1??GetSingleton@DovahAI@DovahAI_Space@@SAPEAV23@XZ@4V23@A])
+	RDX 0x18A5C4F4960      (void*)
+	RBX 0x6095AFF448       (void*)
+	RSP 0x6095AFEF10       (void*)
+	RBP 0x6095AFF010       (void*)
+	RSI 0x1893CF4D420      (BGSImpactDataSet*)
+		File: "Skyrim.esm"
+		Flags: 0x00000009 kDestructible | kInitialized
+		FormID: 0x00019A01
+		FormType: ImpactDataSet (101)
+	RDI 0x0                (size_t) [0]
+	R8  0x18935244A00      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	R9  0x18845081B20      (void*)
+	R10 0x28               (size_t) [40]
+	R11 0x28               (size_t) [40]
+	R12 0x0                (size_t) [0]
+	R13 0x1893CF4E500      (BGSImpactDataSet*)
+		File: "Skyrim.esm"
+		Flags: 0x00000009 kDestructible | kInitialized
+		FormID: 0x0002BD39
+		FormType: ImpactDataSet (101)
+	R14 0x7FF68BFF2D40     (void* -> SkyrimSE.exe+1EC2D40	add [rax], al)
+	R15 0x18935244A00      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+
+STACK:
+	[RSP+0   ] 0x6095AFF448       (void*)
+	[RSP+8   ] 0x6095AFF010       (void*)
+	[RSP+10  ] 0x1893CF4D420      (BGSImpactDataSet*)
+		File: "Skyrim.esm"
+		Flags: 0x00000009 kDestructible | kInitialized
+		FormID: 0x00019A01
+		FormType: ImpactDataSet (101)
+	[RSP+18  ] 0x18B74A3D490      (hkbStateMachine*)
+		Name: "BHR_Master"
+		ID: 0x00000000
+	[RSP+20  ] 0x2                (size_t) [2]
+	[RSP+28  ] 0x18B3CC5B3A0      (void*)
+	[RSP+30  ] 0x18B818E7A20      (void*)
+	[RSP+38  ] 0x6095AFF0F0       (void*)
+	[RSP+40  ] 0x18B74A3E540      (hkbModifierGenerator*)
+		Name: "MG_Default"
+		ID: 0x00000007
+	[RSP+48  ] 0x6973495F50444C00 (size_t) [7598497670021532672]
+	[RSP+50  ] 0x7461626D6F436E   (size_t) [32758172669133678]
+	[RSP+58  ] 0x0                (size_t) [0]
+	[RSP+60  ] 0xF                (size_t) [15]
+	[RSP+68  ] 0x189A0D7A980      (char*) ","
+	[RSP+70  ] 0x7FFC05F783B8     (char*) "Skyrim.esm"
+	[RSP+78  ] 0xA                (size_t) [10]
+	[RSP+80  ] 0x8000000100000000 (size_t) [uint: 9223372041149743104 int: -9223372032559808512]
+	[RSP+88  ] 0x189A0D7A900      (void*)
+	[RSP+90  ] 0x18B3CC46D40      (hkbStateMachine*)
+		Name: "BHR_Master"
+		ID: 0x00000000
+	[RSP+98  ] 0x7FF68AB4983D     (void* -> SkyrimSE.exe+0A1983D	movsxd rcx, eax)
+	[RSP+A0  ] 0x18B00010000      (void*)
+	[RSP+A8  ] 0x18B00000080      (void*)
+	[RSP+B0  ] 0x6095AFF086       (void*)
+	[RSP+B8  ] 0x6095AFF087       (void*)
+	[RSP+C0  ] 0xF                (size_t) [15]
+	[RSP+C8  ] 0x1884B08F1BC      (void* -> PayloadInterpreter.dll+002F1BC	lea r11, [rsp+0x40])
+	[RSP+D0  ] 0x6095AFF078       (void*)
+	[RSP+D8  ] 0x6095AFF091       (void*)
+	[RSP+E0  ] 0x26               (size_t) [38]
+	[RSP+E8  ] 0x1884B06D0B6      (void* -> PayloadInterpreter.dll+000D0B6	mov rax, rbx)
+	[RSP+F0  ] 0x189AFB768B0      (void*)
+	[RSP+F8  ] 0x6095AFF078       (void*)
+	[RSP+100 ] 0x0                (size_t) [0]
+	[RSP+108 ] 0x0                (size_t) [0]
+	[RSP+110 ] 0x0                (size_t) [0]
+	[RSP+118 ] 0x0                (size_t) [0]
+	[RSP+120 ] 0x0                (size_t) [0]
+	[RSP+128 ] 0x0                (size_t) [0]
+	[RSP+130 ] 0x0                (size_t) [0]
+	[RSP+138 ] 0x0                (size_t) [0]
+	[RSP+140 ] 0x0                (size_t) [0]
+	[RSP+148 ] 0x6000000000       (size_t) [412316860416]
+	[RSP+150 ] 0x7FFC06A2F0B0     (void* -> HoYVoicing.dll+003F0B0	mov [rsp+0x08], rbx |  C:\Code\HoY_Voicing_v1170\src\hook.cpp:503 RE::BSEventNotifyControl hooks::animEventHandler::HookedProcessEvent(RE::BSAnimationGraphEvent &,RE::BSTEventSource<RE::BSAnimationGraphEvent> *) [?HookedProcessEvent@animEventHandler@hooks@@AEAA?AW4BSEventNotifyControl@RE@@AEAUBSAnimationGraphEvent@4@PEAV?$BSTEventSource@UBSAnimationGraphEvent@RE@@@4@@Z])
+	[RSP+158 ] 0xF                (size_t) [15]
+	[RSP+160 ] 0x0                (size_t) [0]
+	[RSP+168 ] 0x0                (size_t) [0]
+	[RSP+170 ] 0x3E185934         (size_t) [1041783092]
+	[RSP+178 ] 0x0                (size_t) [0]
+	[RSP+180 ] 0x3E185934         (size_t) [1041783092]
+	[RSP+188 ] 0x0                (size_t) [0]
+	[RSP+190 ] 0x18B3CCD9AE8      (void*)
+	[RSP+198 ] 0x18935244A30      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+1A0 ] 0x6095AFF448       (void*)
+	[RSP+1A8 ] 0x6095AFF448       (void*)
+	[RSP+1B0 ] 0x18B3CCD9AE8      (void*)
+	[RSP+1B8 ] 0x0                (size_t) [0]
+	[RSP+1C0 ] 0x7FFC05F45600     (void* -> LeoneDragonProject.dll+0065600	mov rax, rsp |  C:\Code\Project-Classified\src\Events.cpp:536 RE::BSEventNotifyControl Events_Space::animEventHandler::HookedProcessEvent(RE::BSAnimationGraphEvent &,RE::BSTEventSource<RE::BSAnimationGraphEvent> *) [?HookedProcessEvent@animEventHandler@Events_Space@@AEAA?AW4BSEventNotifyControl@RE@@AEAUBSAnimationGraphEvent@4@PEAV?$BSTEventSource@UBSAnimationGraphEvent@RE@@@4@@Z])
+	[RSP+1C8 ] 0x18935244A00      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+1D0 ] 0x6095AFF138       (void*)
+	[RSP+1D8 ] 0x7FFC050304B1     (void* -> NPCSpellVariance.dll+00704B1	mov edi, eax |  C:\Code\NPC-Spell-Varaince-Unified\src\hook.cpp:4202 RE::BSEventNotifyControl hooks::animEventHandler::HookedProcessEvent(RE::BSAnimationGraphEvent &,RE::BSTEventSource<RE::BSAnimationGraphEvent> *) [?HookedProcessEvent@animEventHandler@hooks@@AEAA?AW4BSEventNotifyControl@RE@@AEAUBSAnimationGraphEvent@4@PEAV?$BSTEventSource@UBSAnimationGraphEvent@RE@@@4@@Z])
+	[RSP+1E0 ] 0x18935244A30      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+1E8 ] 0x6095AFF448       (void*)
+	[RSP+1F0 ] 0x18B3CCD9AE8      (void*)
+	[RSP+1F8 ] 0x18B00000000      (void*)
+	[RSP+200 ] 0x6095AFF1E0       (void*)
+	[RSP+208 ] 0x1884B08FF4C      (void* -> PayloadInterpreter.dll+002FF4C	mov rax, [0x000001884B0C6B00])
+	[RSP+210 ] 0x0                (size_t) [0]
+	[RSP+218 ] 0x6095AFF340       (void*)
+	[RSP+220 ] 0x0                (size_t) [0]
+	[RSP+228 ] 0x1884B08FF30      (void* -> PayloadInterpreter.dll+002FF30	push rbx)
+	[RSP+230 ] 0x0                (size_t) [0]
+	[RSP+238 ] 0x6095AFF448       (void*)
+	[RSP+240 ] 0x6095AFF1E0       (void*)
+	[RSP+248 ] 0x7FFC01A8D11F     (void* -> ProjectGapClose.dll+003D11F	mov edi, eax |  C:\Code\ProjectGapClose\src\hook.cpp:446 RE::BSEventNotifyControl hooks::animEventHandler::HookedProcessEvent(RE::BSAnimationGraphEvent &,RE::BSTEventSource<RE::BSAnimationGraphEvent> *) [?HookedProcessEvent@animEventHandler@hooks@@AEAA?AW4BSEventNotifyControl@RE@@AEAUBSAnimationGraphEvent@4@PEAV?$BSTEventSource@UBSAnimationGraphEvent@RE@@@4@@Z])
+	[RSP+250 ] 0x18935244A00      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+258 ] 0x18935244A30      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+260 ] 0x189A0D7A100      (void*)
+	[RSP+268 ] 0x7FF68AB4486B     (void* -> SkyrimSE.exe+0A1486B	add rsp, 0x98)
+	[RSP+270 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+278 ] 0x0                (size_t) [0]
+	[RSP+280 ] 0x7FF68D127470     (void* -> SkyrimSE.exe+2FF7470	add [rax], al)
+	[RSP+288 ] 0x7FF68AD5A689     (void* -> SkyrimSE.exe+0C2A689	cmp [rbx], eax)
+	[RSP+290 ] 0x7FF68D127470     (void* -> SkyrimSE.exe+2FF7470	add [rax], al)
+	[RSP+298 ] 0x7FF68A2D1CD9     (void* -> SkyrimSE.exe+01A1CD9	test eax, eax)
+	[RSP+2A0 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+2A8 ] 0x7FF68B64F2A0     (void* -> SkyrimSE.exe+151F2A0	add [rax], al)
+	[RSP+2B0 ] 0x18995090C20      (void*)
+	[RSP+2B8 ] 0x7FFC0B520266     (void* -> EngineFixes.dll+00F0266	mov r8d, [rdi+0x68] |  src\tbbmalloc\frontend.cpp:2544 void rml::internal::Block::freeOwnObject(void *) [?freeOwnObject@Block@internal@rml@@QEAAXPEAX@Z])
+	[RSP+2C0 ] 0xFFFFFFFE         (size_t) [4294967294]
+	[RSP+2C8 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+2D0 ] 0x0                (size_t) [0]
+	[RSP+2D8 ] 0x0                (size_t) [0]
+	[RSP+2E0 ] 0x6095AFF448       (void*)
+	[RSP+2E8 ] 0x7FFC01A8D020     (void* -> ProjectGapClose.dll+003D020	mov [rsp+0x08], rbx |  C:\Code\ProjectGapClose\src\hook.cpp:396 RE::BSEventNotifyControl hooks::animEventHandler::HookedProcessEvent(RE::BSAnimationGraphEvent &,RE::BSTEventSource<RE::BSAnimationGraphEvent> *) [?HookedProcessEvent@animEventHandler@hooks@@AEAA?AW4BSEventNotifyControl@RE@@AEAUBSAnimationGraphEvent@4@PEAV?$BSTEventSource@UBSAnimationGraphEvent@RE@@@4@@Z])
+	[RSP+2F0 ] 0x18935244A00      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+2F8 ] 0x18B3CCD9AE8      (void*)
+	[RSP+300 ] 0x6095AFF2E9       (void*)
+	[RSP+308 ] 0x7FFBFF371F7E     (void* -> UND.dll+0051F7E	mov r14d, eax |  C:\Code\Ultimate-NPC-Dodging-PoiseBuild\src\hooks.cpp:122 RE::BSEventNotifyControl hooks::animEventHandler::HookedProcessEvent(RE::BSAnimationGraphEvent &,RE::BSTEventSource<RE::BSAnimationGraphEvent> *) [?HookedProcessEvent@animEventHandler@hooks@@AEAA?AW4BSEventNotifyControl@RE@@AEAUBSAnimationGraphEvent@4@PEAV?$BSTEventSource@UBSAnimationGraphEvent@RE@@@4@@Z])
+	[RSP+310 ] 0x0                (size_t) [0]
+	[RSP+318 ] 0x7FF68AC1DBE3     (void* -> SkyrimSE.exe+0AEDBE3	nop)
+	[RSP+320 ] 0x18B3CCD9AE8      (void*)
+	[RSP+328 ] 0x18B8FC8A5C0      (void*)
+	[RSP+330 ] 0x6095AFF299       (void*)
+	[RSP+338 ] 0x18B3CCE24A0      (void*)
+	[RSP+340 ] 0x18B8FC8A5C0      (void*)
+	[RSP+348 ] 0x400000008        (size_t) [17179869192]
+	[RSP+350 ] 0x4                (size_t) [4]
+	[RSP+358 ] 0x0                (size_t) [0]
+	[RSP+360 ] 0x0                (size_t) [0]
+	[RSP+368 ] 0x18995090C20      (void*)
+	[RSP+370 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+378 ] 0x7FF68B6511A8     (void* -> SkyrimSE.exe+15211A8	sahf)
+	[RSP+380 ] 0x0                (size_t) [0]
+	[RSP+388 ] 0x7FF68AD59EB8     (void* -> SkyrimSE.exe+0C29EB8	mov r12, rax)
+	[RSP+390 ] 0x0                (size_t) [0]
+	[RSP+398 ] 0x7F7FFFFF7F7FFFFF (size_t) [9187343237679939583]
+	[RSP+3A0 ] 0xFFFFFFFF00000000 (size_t) [uint: 18446744069414584320 int: -4294967296]
+	[RSP+3A8 ] 0x0                (size_t) [0]
+	[RSP+3B0 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+3B8 ] 0x1884E7E9900      (void*)
+	[RSP+3C0 ] 0x0                (size_t) [0]
+	[RSP+3C8 ] 0x18B3CCD9AE8      (void*)
+	[RSP+3D0 ] 0x6095AFF448       (void*)
+	[RSP+3D8 ] 0x6095AFF448       (void*)
+	[RSP+3E0 ] 0x3E185934         (size_t) [1041783092]
+	[RSP+3E8 ] 0x0                (size_t) [0]
+	[RSP+3F0 ] 0x3E185934         (size_t) [1041783092]
+	[RSP+3F8 ] 0x0                (size_t) [0]
+	[RSP+400 ] 0x0                (size_t) [0]
+	[RSP+408 ] 0x18B3CCD9AE8      (void*)
+	[RSP+410 ] 0x0                (size_t) [0]
+	[RSP+418 ] 0x6095AFF448       (void*)
+	[RSP+420 ] 0x7FF68D0680A0     (ActorMediator*)
+	[RSP+428 ] 0x18B3CCD9AE8      (void*)
+	[RSP+430 ] 0x6095AFF448       (void*)
+	[RSP+438 ] 0x7FF68A76B03A     (void* -> SkyrimSE.exe+063B03A	mov rbx, [rsp+0x30])
+	[RSP+440 ] 0x18935244A30      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+448 ] 0x0                (size_t) [0]
+	[RSP+450 ] 0x18B3CCD9AE8      (void*)
+	[RSP+458 ] 0x0                (size_t) [0]
+	[RSP+460 ] 0x18B3CC7E800      (void*)
+	[RSP+468 ] 0x7FF68A3D0565     (void* -> SkyrimSE.exe+02A0565	mov ebp, eax)
+	[RSP+470 ] 0x18B3CC7E7E0      (void*)
+	[RSP+478 ] 0x0                (size_t) [0]
+	[RSP+480 ] 0x18B3CCD9B30      (void*)
+	[RSP+488 ] 0x18B3CCD9B30      (void*)
+	[RSP+490 ] 0x6095AFF4B0       (void*)
+	[RSP+498 ] 0x18B3CE64340      (BSAnimationGraphManager*)
+	[RSP+4A0 ] 0x6095AFF5D8       (void*)
+	[RSP+4A8 ] 0x7FF68AC1FAAC     (void* -> SkyrimSE.exe+0AEFAAC	cmp [0x00007FF68BF2EB60], sil)
+	[RSP+4B0 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+4B8 ] 0x18B3CCD9B30      (void*)
+	[RSP+4C0 ] 0x6095AFF509       (void*)
+	[RSP+4C8 ] 0x0                (size_t) [0]
+	[RSP+4D0 ] 0x6095AFF4B0       (void*)
+	[RSP+4D8 ] 0x18B3CCD9A80      (BShkbAnimationGraph*)
+		Project Name: "DragonProject"
+		Holder: 
+			Object Reference: 
+			Flags: 0x00000008 kInitialized
+			Name: "Mirmulnir"
+			FormID: 0xFF00083F
+			FormType: NPC (43)
+			ParentCell: ---
+				File: "Occlusion.esp"
+				Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+				Flags: 0x0004000B 
+				EditorID: "WhiterunWatchtowerExterior"
+				FormID: 0x00009A26
+				FormType: Cell (60)
+	[RSP+4E0 ] 0x0                (size_t) [0]
+	[RSP+4E8 ] 0x18B3CE64380      (void*)
+	[RSP+4F0 ] 0x0                (size_t) [0]
+	[RSP+4F8 ] 0x18995090C00      (void*)
+	[RSP+500 ] 0x0                (size_t) [0]
+	[RSP+508 ] 0x7FF68AC1FBB5     (void* -> SkyrimSE.exe+0AEFBB5	nop)
+	[RSP+510 ] 0x18B4C726900      (void*)
+	[RSP+518 ] 0x18935244A00      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+520 ] 0x18B3CC7E7E0      (void*)
+	[RSP+528 ] 0x18B3CC7E800      (void*)
+	[RSP+530 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+538 ] 0x18B3CCE09B8      (char*) "endGroundAttack"
+	[RSP+540 ] 0x18935244A00      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+548 ] 0x18803DD7058      (void*)
+	[RSP+550 ] 0x0                (size_t) [0]
+	[RSP+558 ] 0x18B3CE64340      (BSAnimationGraphManager*)
+	[RSP+560 ] 0x6095AFF5D8       (void*)
+	[RSP+568 ] 0x18B3CE64380      (void*)
+	[RSP+570 ] 0x18B3CE643D8      (void*)
+	[RSP+578 ] 0x7FF68AC120D4     (void* -> SkyrimSE.exe+0AE20D4	add rbx, 0x08)
+	[RSP+580 ] 0x18B3CE64301      (void*)
+	[RSP+588 ] 0x18B3CE64388      (void*)
+	[RSP+590 ] 0x6095AFF509       (void*)
+	[RSP+598 ] 0x18B3CE64390      (void*)
+	[RSP+5A0 ] 0x1884E7E9FD0      (ScrapHeap*)
+	[RSP+5A8 ] 0x18995090C00      (void*)
+	[RSP+5B0 ] 0x18900000020      (void*)
+	[RSP+5B8 ] 0x7FF600000002     (size_t) [140694538682370]
+	[RSP+5C0 ] 0x7FF68B6511A8     (void* -> SkyrimSE.exe+15211A8	sahf)
+	[RSP+5C8 ] 0x6095AFF4B0       (void*)
+	[RSP+5D0 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+5D8 ] 0x18B3CE64388      (void*)
+	[RSP+5E0 ] 0x18B3CE64390      (void*)
+	[RSP+5E8 ] 0x18B3CE64388      (void*)
+	[RSP+5F0 ] 0x18B3CE64390      (void*)
+	[RSP+5F8 ] 0x18935244A00      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+600 ] 0xC647BCA943FAD129 (size_t) [uint: 14287595778032193833 int: -4159148295677357783]
+	[RSP+608 ] 0xC5A9FABC         (size_t) [3316251324]
+	[RSP+610 ] 0xBE3450F300000001 (size_t) [uint: 13705668570602536961 int: -4741075503107014655]
+	[RSP+618 ] 0x7FF68D127784     (void* -> SkyrimSE.exe+2FF7784	add [rax], al)
+	[RSP+620 ] 0x1884E7E9900      (void*)
+	[RSP+628 ] 0x7FF68D127780     (void* -> SkyrimSE.exe+2FF7780	add [rax], al)
+	[RSP+630 ] 0x7FF68D127788     (void* -> SkyrimSE.exe+2FF7788	add [rax], al)
+	[RSP+638 ] 0x18935244A38      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+640 ] 0x6095AFF5D8       (void*)
+	[RSP+648 ] 0x0                (size_t) [0]
+	[RSP+650 ] 0x768              (size_t) [1896]
+	[RSP+658 ] 0x7FF68A621198     (void* -> SkyrimSE.exe+04F1198	mov bl, 0x01)
+	[RSP+660 ] 0x0                (size_t) [0]
+	[RSP+668 ] 0x0                (size_t) [0]
+	[RSP+670 ] 0x0                (size_t) [0]
+	[RSP+678 ] 0x18B3CE643D8      (void*)
+	[RSP+680 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+688 ] 0x18935244A00      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+690 ] 0x18935244A00      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+698 ] 0x7FF68A3D416B     (void* -> SkyrimSE.exe+02A416B	mov [rsp+0x48], rsi)
+	[RSP+6A0 ] 0x2                (size_t) [2]
+	[RSP+6A8 ] 0x18B3CE64340      (BSAnimationGraphManager*)
+	[RSP+6B0 ] 0x0                (size_t) [0]
+	[RSP+6B8 ] 0x0                (size_t) [0]
+	[RSP+6C0 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+6C8 ] 0x7FF63E185934     (size_t) [140695580465460]
+	[RSP+6D0 ] 0x7FF68A73B7A0     (void* -> SkyrimSE.exe+060B7A0	jmp 0x00007FF68A73E540)
+	[RSP+6D8 ] 0x18935244A00      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+6E0 ] 0x18803D4AF20      (void*)
+	[RSP+6E8 ] 0x18935244AD8      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+6F0 ] 0xFF01000100000000 (size_t) [uint: 18374967958943301632 int: -71776114766249984]
+	[RSP+6F8 ] 0x3F8000003F800000 (size_t) [4575657222473777152]
+	[RSP+700 ] 0x1                (size_t) [1]
+	[RSP+708 ] 0x1891607F4A0      (void*)
+	[RSP+710 ] 0x0                (size_t) [0]
+	[RSP+718 ] 0x7FF68A811A09     (void* -> SkyrimSE.exe+06E1A09	mov rdx, rbx)
+	[RSP+720 ] 0x18B3CC70B80      (BSFadeNode*)
+		Name: "skeleton.nif"
+		RTTIName: "BSFadeNode"
+		ExtraData[0] Name: "BSBoneLOD"
+		ExtraData[1] Name: "BOM"
+		ExtraData[2] Name: "BBX"
+		ExtraData[3] Name: "BSX"
+		ExtraData[4] Name: "SkeletonID"
+		Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Full Name: "Mirmulnir"
+		Checking User Data: -----
+			Object Reference: 
+			Flags: 0x00000008 kInitialized
+			Name: "Mirmulnir"
+			FormID: 0xFF00083F
+			FormType: NPC (43)
+			ParentCell: ---
+				File: "Occlusion.esp"
+				Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+				Flags: 0x0004000B 
+				EditorID: "WhiterunWatchtowerExterior"
+				FormID: 0x00009A26
+				FormType: Cell (60)
+		Checking TESObjectREFR: {}
+			Object Reference: 
+			Flags: 0x00000008 kInitialized
+			Name: "Mirmulnir"
+			FormID: 0xFF00083F
+			FormType: NPC (43)
+			ParentCell: ---
+				File: "Occlusion.esp"
+				Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+				Flags: 0x0004000B 
+				EditorID: "WhiterunWatchtowerExterior"
+				FormID: 0x00009A26
+				FormType: Cell (60)
+		Checking Parent: 7
+			RTTIName: "NiNode"
+			Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+			Checking Parent: 0
+				RTTIName: "BSMultiBoundNode"
+				Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+				Checking Parent: 15
+					Name: "ObjectLODRoot"
+					RTTIName: "NiNode"
+					Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+					Checking Parent: 3
+						Name: "shadow scene node"
+						RTTIName: "ShadowSceneNode"
+						Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+						Checking Parent: 1
+							Name: "WorldRoot Node"
+							RTTIName: "SceneGraph"
+							Flags: kSelectiveUpdate | kSelectiveUpdateTransforms | kSelectiveUpdateController
+		Name: "skeleton.nif"
+	[RSP+728 ] 0x18900000002      (void*)
+	[RSP+730 ] 0x18935244A00      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+738 ] 0x0                (size_t) [0]
+	[RSP+740 ] 0xFFFFFFFFFFFFFFFE (size_t) [uint: 18446744073709551614 int: -2]
+	[RSP+748 ] 0x7FFC7AB3A10B     (void* -> KERNELBASE.dll+006A10B	nop [rax+rax*1], eax)
+	[RSP+750 ] 0x0                (size_t) [0]
+	[RSP+758 ] 0x0                (size_t) [0]
+	[RSP+760 ] 0x0                (size_t) [0]
+	[RSP+768 ] 0x0                (size_t) [0]
+	[RSP+770 ] 0x7FF68D127820     (void* -> SkyrimSE.exe+2FF7820	)
+	[RSP+778 ] 0x7FF68AD62A81     (void* -> SkyrimSE.exe+0C32A81	mov ecx, [rbx+0x0C])
+	[RSP+780 ] 0x10751D           (size_t) [1078557]
+	[RSP+788 ] 0x18935244A00      (Character*)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 
+		Name: "Mirmulnir"
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+		Object Reference: 
+		Flags: 0x00000008 kInitialized
+		Name: "Mirmulnir"
+		FormID: 0xFF00083F
+		FormType: NPC (43)
+		ParentCell: ---
+			File: "Occlusion.esp"
+			Modified by: Skyrim.esm -> Update.esm -> Unofficial Skyrim Special Edition Patch.esp -> Occ_Skyrim_Tamriel.esp -> Skyrim Better Roads and Bridges - All In One - Merged.esp -> Landscape and Water Fixes.esp -> Lux Orbis.esp -> Fabled Forests.esp -> Lanterns Of Skyrim II.esm -> DynDOLOD.esm -> DynDOLOD.esp -> Occlusion.esp
+			Flags: 0x0004000B 
+			EditorID: "WhiterunWatchtowerExterior"
+			FormID: 0x00009A26
+			FormType: Cell (60)
+		File: "Skyrim.esm"
+		Flags: 0x00440409 kDestructible | kInitialized
+		FormID: 0x0005A6CA
+		FormType: ActorCharacter (62)
+	[RSP+790 ] 0x0                (size_t) [0]
+	[RSP+798 ] 0x0                (size_t) [0]
+	[RSP+7A0 ] 0x1                (size_t) [1]
+	[RSP+7A8 ] 0x7FF68D1277D0     (void* -> SkyrimSE.exe+2FF77D0	add [rax], al)
+	[RSP+7B0 ] 0x0                (size_t) [0]
+	[RSP+7B8 ] 0x1891607F4A0      (void*)
+	[RSP+7C0 ] 0x7FF68D1277B0     (BSJobs::JobThread*)
+	[RSP+7C8 ] 0x7FF68AD64C48     (void* -> SkyrimSE.exe+0C34C48	mov r15d, eax)
+	[RSP+7D0 ] 0x1                (size_t) [1]
+	[RSP+7D8 ] 0x1                (size_t) [1]
+	[RSP+7E0 ] 0x0                (size_t) [0]
+	[RSP+7E8 ] 0x6CC              (size_t) [1740]
+	[RSP+7F0 ] 0x0                (size_t) [0]
+	[RSP+7F8 ] 0x0                (size_t) [0]
+	[RSP+800 ] 0x0                (size_t) [0]
+	[RSP+808 ] 0x0                (size_t) [0]
+	[RSP+810 ] 0x0                (size_t) [0]
+	[RSP+818 ] 0x0                (size_t) [0]
+	[RSP+820 ] 0x7FF68D1277B0     (BSJobs::JobThread*)
+	[RSP+828 ] 0x7FF68AD3D6BD     (void* -> SkyrimSE.exe+0C0D6BD	mov rcx, [0x00007FF68D09B9D8])
+	[RSP+830 ] 0x53BE             (size_t) [21438]
+	[RSP+838 ] 0x53BD             (size_t) [21437]
+	[RSP+840 ] 0x0                (size_t) [0]
+	[RSP+848 ] 0x18803D8C9C8      (void*)
+	[RSP+850 ] 0x7FF68D1277B0     (BSJobs::JobThread*)
+	[RSP+858 ] 0x0                (size_t) [0]
+	[RSP+860 ] 0x0                (size_t) [0]
+	[RSP+868 ] 0x7FFC7B797374     (void* -> KERNEL32.DLL+0017374	mov ecx, eax)
+	[RSP+870 ] 0x0                (size_t) [0]
+	[RSP+878 ] 0x0                (size_t) [0]
+	[RSP+880 ] 0x0                (size_t) [0]
+	[RSP+888 ] 0x0                (size_t) [0]
+	[RSP+890 ] 0x0                (size_t) [0]
+	[RSP+898 ] 0x7FFC7CFDCC91     (void* -> ntdll.dll+004CC91	jmp 0x00007FFC7CFDCCB3)
+	[RSP+8A0 ] 0x0                (size_t) [0]
+	[RSP+8A8 ] 0x0                (size_t) [0]
+	[RSP+8B0 ] 0x0                (size_t) [0]
+	[RSP+8B8 ] 0x0                (size_t) [0]
+	[RSP+8C0 ] 0x0                (size_t) [0]
+	[RSP+8C8 ] 0x0                (size_t) [0]
+	[RSP+8D0 ] 0xAA6EA0B00000000  (size_t) [767558119478788096]
+	[RSP+8D8 ] 0x0                (size_t) [0]
+	[RSP+8E0 ] 0x0                (size_t) [0]
+	[RSP+8E8 ] 0x7FFC7ABFC320     (void* -> KERNELBASE.dll+012C320	mov [rsp+0x10], rbx)
+	[RSP+8F0 ] 0x6095AFE080       (void*)
+	[RSP+8F8 ] 0x2560000FFF8E0325 (size_t) [2693152645879563045]
+	[RSP+900 ] 0x7FFC7019292B     (size_t) [140722189183275]
+	[RSP+908 ] 0x6095AFE080       (void*)
+	[RSP+910 ] 0x0                (size_t) [0]
+	[RSP+918 ] 0x0                (size_t) [0]
+	[RSP+920 ] 0x0                (size_t) [0]
+	[RSP+928 ] 0x0                (size_t) [0]
+	[RSP+930 ] 0x0                (size_t) [0]
+	[RSP+938 ] 0x0                (size_t) [0]
+	[RSP+940 ] 0x0                (size_t) [0]
+	[RSP+948 ] 0x0                (size_t) [0]
+	[RSP+950 ] 0x0                (size_t) [0]
+	[RSP+958 ] 0x0                (size_t) [0]
+	[RSP+960 ] 0x0                (size_t) [0]
+	[RSP+968 ] 0x0                (size_t) [0]
+	[RSP+970 ] 0x0                (size_t) [0]
+	[RSP+978 ] 0x0                (size_t) [0]
+	[RSP+980 ] 0x0                (size_t) [0]
+	[RSP+988 ] 0x0                (size_t) [0]
+	[RSP+990 ] 0x0                (size_t) [0]
+	[RSP+998 ] 0x0                (size_t) [0]
+	[RSP+9A0 ] 0x0                (size_t) [0]
+	[RSP+9A8 ] 0x0                (size_t) [0]
+	[RSP+9B0 ] 0x0                (size_t) [0]
+	[RSP+9B8 ] 0x0                (size_t) [0]
+	[RSP+9C0 ] 0x0                (size_t) [0]
+	[RSP+9C8 ] 0x0                (size_t) [0]
+	[RSP+9D0 ] 0x0                (size_t) [0]
+	[RSP+9D8 ] 0x0                (size_t) [0]
+	[RSP+9E0 ] 0x0                (size_t) [0]
+	[RSP+9E8 ] 0x0                (size_t) [0]
+	[RSP+9F0 ] 0x0                (size_t) [0]
+	[RSP+9F8 ] 0x0                (size_t) [0]
+	[RSP+A00 ] 0x0                (size_t) [0]
+	[RSP+A08 ] 0x0                (size_t) [0]
+	[RSP+A10 ] 0x0                (size_t) [0]
+	[RSP+A18 ] 0x0                (size_t) [0]
+	[RSP+A20 ] 0x0                (size_t) [0]
+	[RSP+A28 ] 0x0                (size_t) [0]
+	[RSP+A30 ] 0x0                (size_t) [0]
+	[RSP+A38 ] 0x0                (size_t) [0]
+	[RSP+A40 ] 0x0                (size_t) [0]
+	[RSP+A48 ] 0x0                (size_t) [0]
+	[RSP+A50 ] 0x0                (size_t) [0]
+	[RSP+A58 ] 0x0                (size_t) [0]
+	[RSP+A60 ] 0x0                (size_t) [0]
+	[RSP+A68 ] 0x0                (size_t) [0]
+	[RSP+A70 ] 0x0                (size_t) [0]
+	[RSP+A78 ] 0x0                (size_t) [0]
+	[RSP+A80 ] 0x0                (size_t) [0]
+	[RSP+A88 ] 0x0                (size_t) [0]
+	[RSP+A90 ] 0x0                (size_t) [0]
+	[RSP+A98 ] 0x0                (size_t) [0]
+	[RSP+AA0 ] 0x0                (size_t) [0]
+	[RSP+AA8 ] 0x0                (size_t) [0]
+	[RSP+AB0 ] 0x0                (size_t) [0]
+	[RSP+AB8 ] 0x0                (size_t) [0]
+	[RSP+AC0 ] 0x0                (size_t) [0]
+	[RSP+AC8 ] 0x0                (size_t) [0]
+	[RSP+AD0 ] 0x0                (size_t) [0]
+	[RSP+AD8 ] 0x0                (size_t) [0]
+	[RSP+AE0 ] 0x0                (size_t) [0]
+	[RSP+AE8 ] 0x0                (size_t) [0]
+	[RSP+AF0 ] 0x0                (size_t) [0]
+	[RSP+AF8 ] 0x0                (size_t) [0]
+	[RSP+B00 ] 0x0                (size_t) [0]
+	[RSP+B08 ] 0x0                (size_t) [0]
+	[RSP+B10 ] 0x0                (size_t) [0]
+	[RSP+B18 ] 0x0                (size_t) [0]
+	[RSP+B20 ] 0x0                (size_t) [0]
+	[RSP+B28 ] 0x0                (size_t) [0]
+	[RSP+B30 ] 0x0                (size_t) [0]
+	[RSP+B38 ] 0x0                (size_t) [0]
+	[RSP+B40 ] 0x0                (size_t) [0]
+	[RSP+B48 ] 0x0                (size_t) [0]
+	[RSP+B50 ] 0x0                (size_t) [0]
+	[RSP+B58 ] 0x0                (size_t) [0]
+	[RSP+B60 ] 0x0                (size_t) [0]
+	[RSP+B68 ] 0x0                (size_t) [0]
+	[RSP+B70 ] 0x0                (size_t) [0]
+	[RSP+B78 ] 0x0                (size_t) [0]
+	[RSP+B80 ] 0x0                (size_t) [0]
+	[RSP+B88 ] 0x0                (size_t) [0]
+	[RSP+B90 ] 0x0                (size_t) [0]
+	[RSP+B98 ] 0x0                (size_t) [0]
+	[RSP+BA0 ] 0x0                (size_t) [0]
+	[RSP+BA8 ] 0x0                (size_t) [0]
+	[RSP+BB0 ] 0x0                (size_t) [0]
+	[RSP+BB8 ] 0x0                (size_t) [0]
+	[RSP+BC0 ] 0x0                (size_t) [0]
+	[RSP+BC8 ] 0x0                (size_t) [0]
+	[RSP+BD0 ] 0x0                (size_t) [0]
+	[RSP+BD8 ] 0x0                (size_t) [0]
+	[RSP+BE0 ] 0x0                (size_t) [0]
+	[RSP+BE8 ] 0x0                (size_t) [0]
+	[RSP+BF0 ] 0x0                (size_t) [0]
+	[RSP+BF8 ] 0x0                (size_t) [0]
+	[RSP+C00 ] 0x0                (size_t) [0]
+	[RSP+C08 ] 0x0                (size_t) [0]
+	[RSP+C10 ] 0x0                (size_t) [0]
+	[RSP+C18 ] 0x0                (size_t) [0]
+	[RSP+C20 ] 0x0                (size_t) [0]
+	[RSP+C28 ] 0x0                (size_t) [0]
+	[RSP+C30 ] 0x0                (size_t) [0]
+	[RSP+C38 ] 0x0                (size_t) [0]
+	[RSP+C40 ] 0x0                (size_t) [0]
+	[RSP+C48 ] 0x0                (size_t) [0]
+	[RSP+C50 ] 0x0                (size_t) [0]
+	[RSP+C58 ] 0x0                (size_t) [0]
+	[RSP+C60 ] 0x0                (size_t) [0]
+	[RSP+C68 ] 0x0                (size_t) [0]
+	[RSP+C70 ] 0x0                (size_t) [0]
+	[RSP+C78 ] 0x0                (size_t) [0]
+	[RSP+C80 ] 0x0                (size_t) [0]
+	[RSP+C88 ] 0x0                (size_t) [0]
+	[RSP+C90 ] 0x0                (size_t) [0]
+	[RSP+C98 ] 0x0                (size_t) [0]
+	[RSP+CA0 ] 0x0                (size_t) [0]
+	[RSP+CA8 ] 0x0                (size_t) [0]
+	[RSP+CB0 ] 0x0                (size_t) [0]
+	[RSP+CB8 ] 0x0                (size_t) [0]
+	[RSP+CC0 ] 0x0                (size_t) [0]
+	[RSP+CC8 ] 0x0                (size_t) [0]
+	[RSP+CD0 ] 0x0                (size_t) [0]
+	[RSP+CD8 ] 0x0                (size_t) [0]
+	[RSP+CE0 ] 0x0                (size_t) [0]
+	[RSP+CE8 ] 0x0                (size_t) [0]
+	[RSP+CF0 ] 0x0                (size_t) [0]
+	[RSP+CF8 ] 0x0                (size_t) [0]
+	[RSP+D00 ] 0x0                (size_t) [0]
+	[RSP+D08 ] 0x0                (size_t) [0]
+	[RSP+D10 ] 0x0                (size_t) [0]
+	[RSP+D18 ] 0x0                (size_t) [0]
+	[RSP+D20 ] 0x0                (size_t) [0]
+	[RSP+D28 ] 0x0                (size_t) [0]
+	[RSP+D30 ] 0x0                (size_t) [0]
+	[RSP+D38 ] 0x0                (size_t) [0]
+	[RSP+D40 ] 0x0                (size_t) [0]
+	[RSP+D48 ] 0x0                (size_t) [0]
+	[RSP+D50 ] 0x0                (size_t) [0]
+	[RSP+D58 ] 0x0                (size_t) [0]
+	[RSP+D60 ] 0x0                (size_t) [0]
+	[RSP+D68 ] 0x0                (size_t) [0]
+	[RSP+D70 ] 0x0                (size_t) [0]
+	[RSP+D78 ] 0x0                (size_t) [0]
+	[RSP+D80 ] 0x0                (size_t) [0]
+	[RSP+D88 ] 0x0                (size_t) [0]
+	[RSP+D90 ] 0x0                (size_t) [0]
+	[RSP+D98 ] 0x0                (size_t) [0]
+	[RSP+DA0 ] 0x0                (size_t) [0]
+	[RSP+DA8 ] 0x0                (size_t) [0]
+	[RSP+DB0 ] 0x0                (size_t) [0]
+	[RSP+DB8 ] 0x0                (size_t) [0]
+	[RSP+DC0 ] 0x0                (size_t) [0]
+	[RSP+DC8 ] 0x0                (size_t) [0]
+	[RSP+DD0 ] 0x0                (size_t) [0]
+	[RSP+DD8 ] 0x0                (size_t) [0]
+	[RSP+DE0 ] 0x0                (size_t) [0]
+	[RSP+DE8 ] 0x0                (size_t) [0]
+	[RSP+DF0 ] 0x0                (size_t) [0]
+	[RSP+DF8 ] 0x0                (size_t) [0]
+	[RSP+E00 ] 0x0                (size_t) [0]
+	[RSP+E08 ] 0x0                (size_t) [0]
+	[RSP+E10 ] 0x0                (size_t) [0]
+	[RSP+E18 ] 0x0                (size_t) [0]
+	[RSP+E20 ] 0x0                (size_t) [0]
+	[RSP+E28 ] 0x0                (size_t) [0]
+	[RSP+E30 ] 0x0                (size_t) [0]
+	[RSP+E38 ] 0x0                (size_t) [0]
+	[RSP+E40 ] 0x0                (size_t) [0]
+	[RSP+E48 ] 0x0                (size_t) [0]
+	[RSP+E50 ] 0x0                (size_t) [0]
+	[RSP+E58 ] 0x0                (size_t) [0]
+	[RSP+E60 ] 0x0                (size_t) [0]
+	[RSP+E68 ] 0x0                (size_t) [0]
+	[RSP+E70 ] 0x0                (size_t) [0]
+	[RSP+E78 ] 0x0                (size_t) [0]
+	[RSP+E80 ] 0x0                (size_t) [0]
+	[RSP+E88 ] 0x0                (size_t) [0]
+	[RSP+E90 ] 0x0                (size_t) [0]
+	[RSP+E98 ] 0x0                (size_t) [0]
+	[RSP+EA0 ] 0x0                (size_t) [0]
+	[RSP+EA8 ] 0x0                (size_t) [0]
+	[RSP+EB0 ] 0x0                (size_t) [0]
+	[RSP+EB8 ] 0x0                (size_t) [0]
+	[RSP+EC0 ] 0x0                (size_t) [0]
+	[RSP+EC8 ] 0x0                (size_t) [0]
+	[RSP+ED0 ] 0x0                (size_t) [0]
+	[RSP+ED8 ] 0x0                (size_t) [0]
+	[RSP+EE0 ] 0x0                (size_t) [0]
+	[RSP+EE8 ] 0x0                (size_t) [0]
+	[RSP+EF0 ] 0x0                (size_t) [0]
+	[RSP+EF8 ] 0x0                (size_t) [0]
+	[RSP+F00 ] 0x0                (size_t) [0]
+	[RSP+F08 ] 0x0                (size_t) [0]
+	[RSP+F10 ] 0x0                (size_t) [0]
+	[RSP+F18 ] 0x0                (size_t) [0]
+	[RSP+F20 ] 0x0                (size_t) [0]
+	[RSP+F28 ] 0x0                (size_t) [0]
+	[RSP+F30 ] 0x0                (size_t) [0]
+	[RSP+F38 ] 0x0                (size_t) [0]
+	[RSP+F40 ] 0x0                (size_t) [0]
+	[RSP+F48 ] 0x0                (size_t) [0]
+	[RSP+F50 ] 0x0                (size_t) [0]
+	[RSP+F58 ] 0x0                (size_t) [0]
+	[RSP+F60 ] 0x0                (size_t) [0]
+	[RSP+F68 ] 0x0                (size_t) [0]
+	[RSP+F70 ] 0x0                (size_t) [0]
+	[RSP+F78 ] 0x0                (size_t) [0]
+	[RSP+F80 ] 0x0                (size_t) [0]
+	[RSP+F88 ] 0x0                (size_t) [0]
+	[RSP+F90 ] 0x0                (size_t) [0]
+	[RSP+F98 ] 0x0                (size_t) [0]
+	[RSP+FA0 ] 0x0                (size_t) [0]
+	[RSP+FA8 ] 0x0                (size_t) [0]
+	[RSP+FB0 ] 0x0                (size_t) [0]
+	[RSP+FB8 ] 0x0                (size_t) [0]
+	[RSP+FC0 ] 0x0                (size_t) [0]
+	[RSP+FC8 ] 0x0                (size_t) [0]
+	[RSP+FD0 ] 0x0                (size_t) [0]
+	[RSP+FD8 ] 0x0                (size_t) [0]
+	[RSP+FE0 ] 0x0                (size_t) [0]
+	[RSP+FE8 ] 0x0                (size_t) [0]
+	[RSP+FF0 ] 0x0                (size_t) [0]
+	[RSP+FF8 ] 0x0                (size_t) [0]
+	[RSP+1000] 0x0                (size_t) [0]
+	[RSP+1008] 0x0                (size_t) [0]
+	[RSP+1010] 0x0                (size_t) [0]
+	[RSP+1018] 0x0                (size_t) [0]
+	[RSP+1020] 0x0                (size_t) [0]
+	[RSP+1028] 0x0                (size_t) [0]
+	[RSP+1030] 0x0                (size_t) [0]
+	[RSP+1038] 0x0                (size_t) [0]
+	[RSP+1040] 0x0                (size_t) [0]
+	[RSP+1048] 0x0                (size_t) [0]
+	[RSP+1050] 0x0                (size_t) [0]
+	[RSP+1058] 0x0                (size_t) [0]
+	[RSP+1060] 0x0                (size_t) [0]
+	[RSP+1068] 0x0                (size_t) [0]
+	[RSP+1070] 0x0                (size_t) [0]
+	[RSP+1078] 0x0                (size_t) [0]
+	[RSP+1080] 0x0                (size_t) [0]
+	[RSP+1088] 0x0                (size_t) [0]
+	[RSP+1090] 0x0                (size_t) [0]
+	[RSP+1098] 0x0                (size_t) [0]
+	[RSP+10A0] 0x0                (size_t) [0]
+	[RSP+10A8] 0x0                (size_t) [0]
+	[RSP+10B0] 0x0                (size_t) [0]
+	[RSP+10B8] 0x0                (size_t) [0]
+	[RSP+10C0] 0x0                (size_t) [0]
+	[RSP+10C8] 0x0                (size_t) [0]
+	[RSP+10D0] 0x0                (size_t) [0]
+	[RSP+10D8] 0x0                (size_t) [0]
+	[RSP+10E0] 0x0                (size_t) [0]
+	[RSP+10E8] 0x0                (size_t) [0]
+
+MODULES:
+	XINPUT1_3.dll                           0x000000400000
+	steam_api64.dll                         0x000051A20000
+	X3DAudio1_7.dll                         0x000051A60000
+	binkw64.dll                             0x000180000000
+	BetterJumpingSE.dll                     0x0188138B0000
+	PayloadInterpreter.dll                  0x01884B060000
+	SkyrimSE.exe                            0x7FF68A130000
+	DSOUND.DLL                              0x7FFBFE8E0000
+	amd_fidelityfx_framegeneration_dx12.dll 0x7FFBFE980000
+	sl.nis.dll                              0x7FFBFEA90000
+	gameoverlayrenderer64.dll               0x7FFBFEB80000
+	YesImSure.dll                           0x7FFBFED30000
+	WhichKey-NG.dll                         0x7FFBFEDE0000
+	w_LeveledListObjectSwapper.dll          0x7FFBFEF70000
+	valhallaCombat.dll                      0x7FFBFF070000
+	UniqueMapWeather.dll                    0x7FFBFF110000
+	UnequipQuiverSE.dll                     0x7FFBFF1B0000
+	Underwear.dll                           0x7FFBFF280000
+	UND.dll                                 0x7FFBFF320000
+	TrueHUD.dll                             0x7FFBFF3B0000
+	TrueDirectionalMovement.dll             0x7FFBFF470000
+	TheNewGentleman.dll                     0x7FFBFF570000
+	TerrainHelper.dll                       0x7FFBFF6B0000
+	SurvivalControlPanel.dll                0x7FFBFF8F0000
+	Subtitles.dll                           0x7FFBFF960000
+	STB_ActiveEffects.dll                   0x7FFBFFB10000
+	StayAtSystemPageSE.dll                  0x7FFBFFCA0000
+	StaggerEffectFix.dll                    0x7FFBFFD30000
+	SSEDisplayTweaks.dll                    0x7FFBFFE10000
+	SprintStutteringFix.dll                 0x7FFBFFEB0000
+	SpeedCastingRemake.dll                  0x7FFBFFF40000
+	SoundRecordDistributor.dll              0x7FFBFFFF0000
+	SMP Wind.dll                            0x7FFC000D0000
+	SmoothCam.dll                           0x7FFC001D0000
+	SkyrimScripting.MessageBox.dll          0x7FFC00340000
+	SkyrimOutfitSystemSE.dll                0x7FFC003E0000
+	skyrim-freeze-fix.dll                   0x7FFC007E0000
+	SkyPatcher.dll                          0x7FFC00870000
+	skee64.dll                              0x7FFC00A80000
+	skee64-memleak-patch.dll                0x7FFC00C70000
+	SimpleDualSheath.dll                    0x7FFC00CC0000
+	ShowPlayerInMenus.dll                   0x7FFC00D60000
+	ScriptEffectArchetypeCrashFix.dll       0x7FFC00DD0000
+	ScrambledBugs.dll                       0x7FFC00E50000
+	SCAR.dll                                0x7FFC00EB0000
+	ScaleformTranslationPP.dll              0x7FFC01080000
+	savefile-grouping-fix.dll               0x7FFC01190000
+	SanguineSymphony.dll                    0x7FFC01270000
+	RoguesGallery.dll                       0x7FFC01480000
+	RemoveAllItemsFix.dll                   0x7FFC015F0000
+	RememberLockpickAngle.dll               0x7FFC01680000
+	RecursionFPSFix.dll                     0x7FFC016F0000
+	QuickLootIE.dll                         0x7FFC017D0000
+	ProjectGapClose.dll                     0x7FFC01A50000
+	Precision.dll                           0x7FFC01AC0000
+	po3_Tweaks.dll                          0x7FFC01CA0000
+	po3_SpellPerkItemDistributor.dll        0x7FFC01DA0000
+	po3_SimpleOffenceSuppression.dll        0x7FFC01F60000
+	po3_ReadOrTakeBooks.dll                 0x7FFC02000000
+	po3_PapyrusExtender.dll                 0x7FFC020E0000
+	po3_MenuZoom.dll                        0x7FFC023D0000
+	po3_MagicSneakAttacks.dll               0x7FFC024A0000
+	po3_LockVariations.dll                  0x7FFC02580000
+	po3_LightPlacer.dll                     0x7FFC026B0000
+	po3_KeywordItemDistributor.dll          0x7FFC02870000
+	po3_FEC.dll                             0x7FFC02A10000
+	po3_FavoriteMiscItems.dll               0x7FFC02B30000
+	po3_EssentialFavorites.dll              0x7FFC02BE0000
+	po3_EnhancedReanimation.dll             0x7FFC02C80000
+	po3_EnhancedInvisibility.dll            0x7FFC02D20000
+	po3_DualCastingFix.dll                  0x7FFC02DD0000
+	po3_DialogueHistory.dll                 0x7FFC02E70000
+	po3_CameraPersistenceFixes.dll          0x7FFC03180000
+	po3_BaseObjectSwapper.dll               0x7FFC03260000
+	po3_AnimObjectSwapper.dll               0x7FFC033B0000
+	PersistentFavorites.dll                 0x7FFC03460000
+	PerkEntryPointExtender.dll              0x7FFC03550000
+	PapyrusUtil.dll                         0x7FFC03740000
+	PapyrusTweaks.dll                       0x7FFC038C0000
+	PapyrusIniManipulator.dll               0x7FFC039C0000
+	PAPER.dll                               0x7FFC03AB0000
+	PairedAnimationImprovements.dll         0x7FFC03B30000
+	oxygenMeter2.dll                        0x7FFC03BA0000
+	OverlayFix.dll                          0x7FFC03C90000
+	OStim.dll                               0x7FFC03D50000
+	OpenAnimationReplacer.dll               0x7FFC04450000
+	OpenAnimationReplacer-Math.dll          0x7FFC047B0000
+	OBody.dll                               0x7FFC04E50000
+	NPCWaterAIFix.dll                       0x7FFC04F40000
+	NPCSpellVariance.dll                    0x7FFC04FC0000
+	NightmareNight.dll                      0x7FFC05090000
+	NGIO-NG.dll                             0x7FFC05170000
+	NativeEditorIDFix.dll                   0x7FFC05360000
+	MRCrashFix.dll                          0x7FFC053C0000
+	MoreInformativeConsole.dll              0x7FFC05420000
+	mfgfix.dll                              0x7FFC05550000
+	MergeMapper.dll                         0x7FFC05610000
+	MediaKeysFix.dll                        0x7FFC056F0000
+	MCO.dll                                 0x7FFC05760000
+	MCMHelper.dll                           0x7FFC057F0000
+	MaxsuIFrame.dll                         0x7FFC058D0000
+	MaxsuDetectionMeter.dll                 0x7FFC059E0000
+	MaxsuAIProcessFix.dll                   0x7FFC05BF0000
+	MapMarkerFramework.dll                  0x7FFC05C60000
+	LoadingScreenTruce.dll                  0x7FFC05D30000
+	LeveledListCrashPrevention.dll          0x7FFC05E00000
+	LeoneDragonProject.dll                  0x7FFC05EE0000
+	k101PapyrusFunctions.dll                0x7FFC05FA0000
+	JContainers64.dll                       0x7FFC060A0000
+	InventoryInjector.dll                   0x7FFC063E0000
+	IntuitiveDragonRideControl.dll          0x7FFC06490000
+	InstantlySkipDialogueNG.dll             0x7FFC06580000
+	InfinityUI.dll                          0x7FFC06630000
+	IndividualShoutCooldownRemake.dll       0x7FFC06790000
+	ImWalkinHere.dll                        0x7FFC067F0000
+	ImprovedCameraSE.dll                    0x7FFC06880000
+	HoYVoicing.dll                          0x7FFC069F0000
+	HookDamage.dll                          0x7FFC06A60000
+	HoldOnASec.dll                          0x7FFC06AC0000
+	HelpExtender.dll                        0x7FFC06B60000
+	hdtSMP64.dll                            0x7FFC06C00000
+	GrassSamplerFix.dll                     0x7FFC07430000
+	gotobed.dll                             0x7FFC074C0000
+	Fuz Ro D'oh.dll                         0x7FFC07540000
+	FormListManipulator.dll                 0x7FFC075B0000
+	FloatingDamageV2.dll                    0x7FFC076A0000
+	FixNPCPermaBlock.dll                    0x7FFC07710000
+	FavoritesMenuEffectsDescription.dll     0x7FFC077B0000
+	FaceGenFixes.dll                        0x7FFC07850000
+	Experience.dll                          0x7FFC078E0000
+	EquipEnchantmentFix.dll                 0x7FFC07B80000
+	encounter_zones_unlocked.dll            0x7FFC07C00000
+	EldenParry.dll                          0x7FFC07C60000
+	DynDOLOD.DLL                            0x7FFC07CD0000
+	DynamicStringDistributor.dll            0x7FFC07DB0000
+	DtryKeyUtil.dll                         0x7FFC07EC0000
+	DraugrShoutVoicing.dll                  0x7FFC07F60000
+	DPIScalingFix.dll                       0x7FFC07FC0000
+	doticu_fix_blank_names.dll              0x7FFC08050000
+	DontEatSpellTomes.dll                   0x7FFC080F0000
+	DodgeFramework.dll                      0x7FFC081C0000
+	dmenu.dll                               0x7FFC082A0000
+	DismemberingFramework.dll               0x7FFC083B0000
+	DescriptionFramework.dll                0x7FFC08620000
+	DeathIdleFix.dll                        0x7FFC08730000
+	DbSkseFunctions.dll                     0x7FFC08920000
+	CustomSkills.dll                        0x7FFC08B10000
+	CraftingCategories.dll                  0x7FFC08BA0000
+	CParalysisMod.dll                       0x7FFC08C20000
+	CoreImpactFramework.dll                 0x7FFC08C80000
+	ConsoleUtilSSE.dll                      0x7FFC08F20000
+	ConsiderateFollowers.dll                0x7FFC09080000
+	ComprehensiveAttackRatePatch.dll        0x7FFC09180000
+	CompassNavigationOverhaul.dll           0x7FFC09370000
+	CrashLogger.dll                         0x7FFC09500000
+	CommunityShaders.dll                    0x7FFC09800000
+	CombatPathingRevolution.dll             0x7FFC0A600000
+	CombatMusicFix.dll                      0x7FFC0A730000
+	CCExtender.dll                          0x7FFC0A7D0000
+	cbp.dll                                 0x7FFC0A850000
+	CastingBar.dll                          0x7FFC0A970000
+	BugFixesSSE.dll                         0x7FFC0AAF0000
+	BR180.dll                               0x7FFC0AB50000
+	BoundWeaponFix.dll                      0x7FFC0ABC0000
+	BladeAndBlunt.dll                       0x7FFC0AC70000
+	BFCO_SKSE.dll                           0x7FFC0AD30000
+	BFCO.dll                                0x7FFC0AE20000
+	BetterThirdPersonSelection.dll          0x7FFC0AF00000
+	BehaviorDataInjector.dll                0x7FFC0B170000
+	AnimationMotionRevolution.dll           0x7FFC0B2C0000
+	EngineFixes.dll                         0x7FFC0B430000
+	System.Core.ni.dll                      0x7FFC0B6E0000
+	D3DCOMPILER_47.dll                      0x7FFC0C170000
+	WINHTTP.dll                             0x7FFC0C5D0000
+	MaxsuCombatEscape.dll                   0x7FFC0D150000
+	skse64_1_5_97.dll                       0x7FFC0D500000
+	HavokFix64.dll                          0x7FFC0D6F0000
+	BetterGrabbing.dll                      0x7FFC0D7D0000
+	SKSEMenuFramework.dll                   0x7FFC0EEC0000
+	tier0_s64.dll                           0x7FFC0F0C0000
+	steamclient64.dll                       0x7FFC0F260000
+	SkyrimUncapper.dll                      0x7FFC21190000
+	mscorlib.ni.dll                         0x7FFC23D70000
+	MagExtender.dll                         0x7FFC32960000
+	System.ni.dll                           0x7FFC32E00000
+	clrjit.dll                              0x7FFC33A30000
+	ucrtbase_clr0400.dll                    0x7FFC33B60000
+	clr.dll                                 0x7FFC33C30000
+	mscoreei.dll                            0x7FFC345E0000
+	mscoree.dll                             0x7FFC34680000
+	fiss.dll                                0x7FFC42180000
+	PriorityMod.dll                         0x7FFC42AF0000
+	ImprovedHelpCommand.dll                 0x7FFC434C0000
+	ClassicSprinting.dll                    0x7FFC43A20000
+	BackportedESLSupport.dll                0x7FFC43FA0000
+	AuroraFix.dll                           0x7FFC44050000
+	NetScriptFramework.SkyrimSE.dll         0x7FFC440B0000
+	FixNotesForSkyUI.dll                    0x7FFC44370000
+	usvfs_x64.dll                           0x7FFC45130000
+	ANDR_PapyrusFunctions.dll               0x7FFC45970000
+	XAudio2_7.dll                           0x7FFC45A40000
+	sl.common.dll                           0x7FFC45AD0000
+	sl.interposer.dll                       0x7FFC45B90000
+	AnimationQueueFix.dll                   0x7FFC45EC0000
+	AHZmoreHUDPlugin.dll                    0x7FFC46150000
+	DP_Extender.dll                         0x7FFC478E0000
+	AlternateConversationCamera.dll         0x7FFC47B80000
+	ExATKDataPlugin.dll                     0x7FFC48980000
+	AHZmoreHUDInventory.dll                 0x7FFC489B0000
+	AnimatedStaticReload.dll                0x7FFC498A0000
+	ActorLimitFix.dll                       0x7FFC4BF30000
+	A0D789patch.dll                         0x7FFC4C280000
+	VoltekLib.Detours.dll                   0x7FFC4C2E0000
+	BarterLimitFix.dll                      0x7FFC4C770000
+	NetScriptFramework.Runtime.dll          0x7FFC50010000
+	gdiplus.dll                             0x7FFC53E10000
+	Secur32.dll                             0x7FFC55620000
+	VCRUNTIME140_CLR0400.dll                0x7FFC56240000
+	VCRUNTIME140_1_CLR0400.dll              0x7FFC57630000
+	skse64_steam_loader.dll                 0x7FFC57830000
+	VCOMP140.DLL                            0x7FFC57870000
+	COMCTL32.dll                            0x7FFC57AE0000
+	vstdlib_s64.dll                         0x7FFC58210000
+	MSVCP140_ATOMIC_WAIT.dll                0x7FFC585D0000
+	MSVCP140.dll                            0x7FFC585F0000
+	DINPUT8.dll                             0x7FFC58880000
+	VoltekLib.RelocationDatabase.dll        0x7FFC58980000
+	drvstore.dll                            0x7FFC58BA0000
+	virtdisk.dll                            0x7FFC636C0000
+	d3d12.dll                               0x7FFC63700000
+	VCRUNTIME140.dll                        0x7FFC642C0000
+	VoltekLib.UnicodeConverter.dll          0x7FFC644C0000
+	atidxx64.dll                            0x7FFC652E0000
+	VCRUNTIME140_1.dll                      0x7FFC673D0000
+	xinput1_4.dll                           0x7FFC67B60000
+	VoltekLib.MemoryManager.dll             0x7FFC67CB0000
+	MpOav.dll                               0x7FFC67F90000
+	aticfx64.dll                            0x7FFC68360000
+	FLTLIB.DLL                              0x7FFC68D10000
+	atiuxp64.dll                            0x7FFC68E40000
+	amsi.dll                                0x7FFC697D0000
+	dxcore.dll                              0x7FFC697F0000
+	AUDIOSES.DLL                            0x7FFC69D10000
+	amdihk64.dll                            0x7FFC6AB10000
+	MPR.dll                                 0x7FFC6B8E0000
+	urlmon.dll                              0x7FFC6B900000
+	MPCLIENT.DLL                            0x7FFC6C1A0000
+	winmmbase.dll                           0x7FFC6CB40000
+	dbgcore.DLL                             0x7FFC6CC90000
+	WINMM.dll                               0x7FFC6CD20000
+	webio.dll                               0x7FFC6CDC0000
+	srvcli.dll                              0x7FFC6EAA0000
+	iertutil.dll                            0x7FFC6EAD0000
+	inputhost.dll                           0x7FFC6FAD0000
+	rasadhlp.dll                            0x7FFC6FC30000
+	WindowManagementAPI.dll                 0x7FFC6FC40000
+	textinputframework.dll                  0x7FFC6FD30000
+	cryptnet.dll                            0x7FFC6FE30000
+	Windows.UI.dll                          0x7FFC6FEF0000
+	MSIMG32.dll                             0x7FFC70030000
+	amd_fidelityfx_loader_dx12.dll          0x7FFC70440000
+	large_sector_fix.dll                    0x7FFC70450000
+	d3dx9_42.dll                            0x7FFC709C0000
+	d3d11.dll                               0x7FFC71890000
+	d3dcompiler_47.dll                      0x7FFC72090000
+	twinapi.appcore.dll                     0x7FFC72B80000
+	dcomp.dll                               0x7FFC72D90000
+	CoreMessaging.dll                       0x7FFC72F80000
+	MMDevApi.dll                            0x7FFC743A0000
+	VERSION.dll                             0x7FFC74D30000
+	CoreUIComponents.dll                    0x7FFC74D50000
+	apphelp.dll                             0x7FFC750B0000
+	avrt.dll                                0x7FFC75250000
+	WINHTTP.DLL                             0x7FFC75550000
+	dhcpcsvc6.DLL                           0x7FFC759E0000
+	Oleacc.dll                              0x7FFC75E70000
+	dhcpcsvc.DLL                            0x7FFC764A0000
+	WINNSI.DLL                              0x7FFC76680000
+	dbghelp.dll                             0x7FFC76760000
+	wevtapi.dll                             0x7FFC771A0000
+	wintypes.dll                            0x7FFC77420000
+	WSOCK32.dll                             0x7FFC77680000
+	PROPSYS.dll                             0x7FFC77820000
+	windowscodecs.dll                       0x7FFC77C20000
+	UxTheme.dll                             0x7FFC77DF0000
+	resourcepolicyclient.dll                0x7FFC78000000
+	dwmapi.dll                              0x7FFC782F0000
+	kernel.appcore.dll                      0x7FFC78400000
+	windows.storage.dll                     0x7FFC78600000
+	HID.DLL                                 0x7FFC78DB0000
+	gpapi.dll                               0x7FFC78DC0000
+	dxgi.dll                                0x7FFC78E10000
+	rsaenh.dll                              0x7FFC79560000
+	ntmarta.dll                             0x7FFC797B0000
+	IPHLPAPI.DLL                            0x7FFC79920000
+	DNSAPI.dll                              0x7FFC79960000
+	netutils.dll                            0x7FFC79A30000
+	MSWSOCK.dll                             0x7FFC79C40000
+	CRYPTSP.dll                             0x7FFC79E30000
+	CRYPTBASE.DLL                           0x7FFC79E50000
+	Wldp.dll                                0x7FFC79EE0000
+	MSASN1.dll                              0x7FFC7A070000
+	devobj.dll                              0x7FFC7A240000
+	UMPDC.dll                               0x7FFC7A320000
+	powrprof.dll                            0x7FFC7A3F0000
+	SSPICLI.DLL                             0x7FFC7A4D0000
+	USERENV.dll                             0x7FFC7A510000
+	profapi.dll                             0x7FFC7A550000
+	cfgmgr32.dll                            0x7FFC7A620000
+	bcrypt.dll                              0x7FFC7A670000
+	ucrtbase.dll                            0x7FFC7A6A0000
+	CRYPT32.dll                             0x7FFC7A7A0000
+	msvcp_win.dll                           0x7FFC7A900000
+	WINTRUST.dll                            0x7FFC7AA50000
+	KERNELBASE.dll                          0x7FFC7AAD0000
+	win32u.dll                              0x7FFC7ADD0000
+	gdi32full.dll                           0x7FFC7AE00000
+	bcryptPrimitives.dll                    0x7FFC7AF20000
+	imagehlp.dll                            0x7FFC7AFB0000
+	SHLWAPI.dll                             0x7FFC7AFD0000
+	WS2_32.dll                              0x7FFC7B030000
+	IMM32.dll                               0x7FFC7B0A0000
+	GDI32.dll                               0x7FFC7B0D0000
+	SETUPAPI.dll                            0x7FFC7B160000
+	USER32.dll                              0x7FFC7B5D0000
+	KERNEL32.DLL                            0x7FFC7B780000
+	MSCTF.dll                               0x7FFC7B850000
+	clbcatq.dll                             0x7FFC7B970000
+	msvcrt.dll                              0x7FFC7BA20000
+	ADVAPI32.dll                            0x7FFC7BB20000
+	shcore.dll                              0x7FFC7BBE0000
+	OLEAUT32.dll                            0x7FFC7BCA0000
+	combase.dll                             0x7FFC7BD70000
+	PSAPI.DLL                               0x7FFC7C0D0000
+	sechost.dll                             0x7FFC7C170000
+	ole32.dll                               0x7FFC7C210000
+	SHELL32.dll                             0x7FFC7C4F0000
+	NSI.dll                                 0x7FFC7CC60000
+	COMDLG32.dll                            0x7FFC7CCD0000
+	RPCRT4.dll                              0x7FFC7CE30000
+	ntdll.dll                               0x7FFC7CF90000
+
+SKSE PLUGINS:
+	A0D789patch.dll
+	ActorLimitFix.dll
+	AHZmoreHUDInventory.dll v0.1.0.20
+	AHZmoreHUDPlugin.dll v4.1.2
+	AlternateConversationCamera.dll
+	ANDR_PapyrusFunctions.dll
+	AnimatedStaticReload.dll v1.0.1
+	AnimationMotionRevolution.dll
+	AnimationQueueFix.dll v1.0.1
+	AuroraFix.dll v1
+	BackportedESLSupport.dll
+	BarterLimitFix.dll
+	BehaviorDataInjector.dll v0.1.3
+	BetterGrabbing.dll v0.1.12
+	BetterJumpingSE.dll
+	BetterThirdPersonSelection.dll v1
+	BFCO.dll v3.0.9
+	BFCO_SKSE.dll v1.5
+	BladeAndBlunt.dll v3.5
+	BoundWeaponFix.dll v1
+	BR180.dll v1.1
+	BugFixesSSE.dll
+	CastingBar.dll v3
+	cbp.dll
+	CCExtender.dll v1.8
+	ClassicSprinting.dll
+	CombatMusicFix.dll v1
+	CombatPathingRevolution.dll v0.3
+	CommunityShaders.dll v1.4.6
+	CompassNavigationOverhaul.dll
+	ComprehensiveAttackRatePatch.dll v1.1.2.14
+	ConsiderateFollowers.dll v1.3
+	ConsoleUtilSSE.dll v1.5.1
+	CoreImpactFramework.dll v1.2.5
+	CParalysisMod.dll v1.1
+	CraftingCategories.dll v1.1.1
+	CrashLogger.dll v1.16
+	CustomSkills.dll v2.0.2
+	DbSkseFunctions.dll
+	DeathIdleFix.dll v1.0.1
+	DescriptionFramework.dll v2.1.1
+	DismemberingFramework.dll v1.0.6
+	dmenu.dll v1
+	DodgeFramework.dll v1
+	DontEatSpellTomes.dll v1.2
+	doticu_fix_blank_names.dll
+	DP_Extender.dll
+	DPIScalingFix.dll v1
+	DraugrShoutVoicing.dll v1.1
+	DtryKeyUtil.dll v1
+	DynamicStringDistributor.dll v1.2.5
+	DynDOLOD.DLL v3.0.36
+	EldenParry.dll v0.0.1
+	encounter_zones_unlocked.dll
+	EngineFixes.dll v7.0.19
+	EquipEnchantmentFix.dll v1.3.5
+	ExATKDataPlugin.dll
+	Experience.dll v3.5
+	FaceGenFixes.dll v1.0.1
+	FavoritesMenuEffectsDescription.dll
+	fiss.dll
+	FixNotesForSkyUI.dll v1.2.1
+	FixNPCPermaBlock.dll v1
+	FloatingDamageV2.dll v2.0.1
+	FormListManipulator.dll v1.8.1
+	Fuz Ro D'oh.dll v1.7.12.1123
+	gotobed.dll v2.0.7
+	GrassSamplerFix.dll v1.0.1
+	HavokFix64.dll
+	hdtSMP64.dll
+	HelpExtender.dll v1.2.1
+	HoldOnASec.dll v1.1
+	HookDamage.dll v1
+	HoYVoicing.dll v1.1
+	ImprovedCameraSE.dll
+	ImprovedHelpCommand.dll
+	ImWalkinHere.dll v1.7
+	IndividualShoutCooldownRemake.dll v1.0.1
+	InfinityUI.dll v2.0.3
+	InstantlySkipDialogueNG.dll v1.1.1
+	IntuitiveDragonRideControl.dll
+	InventoryInjector.dll v1.1
+	JContainers64.dll v4.1.13
+	k101PapyrusFunctions.dll v1
+	large_sector_fix.dll
+	LeoneDragonProject.dll v1
+	LeveledListCrashPrevention.dll v1.1
+	LoadingScreenTruce.dll v0.0.1
+	MagExtender.dll
+	MapMarkerFramework.dll v2.0.1
+	MaxsuAIProcessFix.dll v1
+	MaxsuCombatEscape.dll v0.8.3
+	MaxsuDetectionMeter.dll v1.1.1
+	MaxsuIFrame.dll v1.0.3
+	MCMHelper.dll v1.4
+	MCO.dll v1
+	MediaKeysFix.dll v1.0.1
+	MergeMapper.dll v1.5
+	mfgfix.dll v1
+	MoreInformativeConsole.dll v1.2.2
+	MRCrashFix.dll
+	NativeEditorIDFix.dll v1.2.2
+	NGIO-NG.dll v1.5.8
+	NightmareNight.dll v2.2.1
+	NPCSpellVariance.dll v1
+	NPCWaterAIFix.dll
+	OBody.dll v4.3.7
+	OpenAnimationReplacer-Math.dll v1.0.2
+	OpenAnimationReplacer.dll v2.3.6
+	OStim.dll v7.3.5.2
+	OverlayFix.dll v0.0.1
+	oxygenMeter2.dll v1.0.7
+	PairedAnimationImprovements.dll v1.0.2
+	PAPER.dll v2.2.4
+	PapyrusIniManipulator.dll v1.9.7
+	PapyrusTweaks.dll v4.1
+	PapyrusUtil.dll
+	PayloadInterpreter.dll v1
+	PerkEntryPointExtender.dll v1
+	PersistentFavorites.dll v0.3.1
+	po3_AnimObjectSwapper.dll v1.1
+	po3_BaseObjectSwapper.dll v3.3.1
+	po3_CameraPersistenceFixes.dll v1.1
+	po3_DialogueHistory.dll v2.2
+	po3_DualCastingFix.dll v1
+	po3_EnhancedInvisibility.dll v1.3
+	po3_EnhancedReanimation.dll v1.5.1
+	po3_EssentialFavorites.dll v2.3
+	po3_FavoriteMiscItems.dll v3.7.1
+	po3_FEC.dll v5.1
+	po3_KeywordItemDistributor.dll v3.4
+	po3_LightPlacer.dll v4.0.4
+	po3_LockVariations.dll v4
+	po3_MagicSneakAttacks.dll v1.3
+	po3_MenuZoom.dll v1.0.2
+	po3_PapyrusExtender.dll v5.10
+	po3_ReadOrTakeBooks.dll v1.4
+	po3_SimpleOffenceSuppression.dll v2.2.1
+	po3_SpellPerkItemDistributor.dll v7.1.3
+	po3_Tweaks.dll v1.13
+	Precision.dll v2.0.4
+	PriorityMod.dll
+	ProjectGapClose.dll v1.1
+	QuickLootIE.dll v3.4
+	RecursionFPSFix.dll v1.1
+	RememberLockpickAngle.dll
+	RemoveAllItemsFix.dll v1.1
+	RoguesGallery.dll v1.0.0.1
+	SanguineSymphony.dll v1.1
+	savefile-grouping-fix.dll v1.0.2
+	ScaleformTranslationPP.dll v1.8
+	SCAR.dll v1.0.6
+	ScrambledBugs.dll
+	ScriptEffectArchetypeCrashFix.dll
+	ShowPlayerInMenus.dll v2.0.2
+	SimpleDualSheath.dll v1.5.6
+	skee64-memleak-patch.dll v1
+	skee64.dll
+	SKSEMenuFramework.dll v2.1.1
+	SkyPatcher.dll v1
+	skyrim-freeze-fix.dll v0.0.4
+	SkyrimOutfitSystemSE.dll v0.7
+	SkyrimScripting.MessageBox.dll
+	SkyrimUncapper.dll
+	SmoothCam.dll
+	SMP Wind.dll v1
+	SoundRecordDistributor.dll v1.5
+	SpeedCastingRemake.dll v1
+	SprintStutteringFix.dll v1
+	SSEDisplayTweaks.dll v0.5.16
+	StaggerEffectFix.dll v1.0.1
+	StayAtSystemPageSE.dll v1.5
+	STB_ActiveEffects.dll v1
+	Subtitles.dll v0.6.1
+	SurvivalControlPanel.dll v1
+	TerrainHelper.dll
+	TheNewGentleman.dll v4.2
+	TrueDirectionalMovement.dll v2.2.6
+	TrueHUD.dll v1.1.9
+	UND.dll v1.1
+	Underwear.dll v1.2.2
+	UnequipQuiverSE.dll
+	UniqueMapWeather.dll v1.1.1
+	valhallaCombat.dll v1
+	w_LeveledListObjectSwapper.dll
+	WhichKey-NG.dll v1.1
+	YesImSure.dll v1.5
+
+PLUGINS:
+	Light: 161	Regular: 220	Total: 381
+	[ 0]     Skyrim.esm
+	[ 1]     Update.esm
+	[ 2]     Dawnguard.esm
+	[ 3]     HearthFires.esm
+	[ 4]     Dragonborn.esm
+	[ 5]     ccasvsse001-almsivi.esm
+	[ 6]     ccbgssse001-fish.esm
+	[ 7]     cctwbsse001-puzzledungeon.esm
+	[ 8]     cceejsse001-hstead.esm
+	[ 9]     ccbgssse016-umbra.esm
+	[ A]     ccbgssse031-advcyrus.esm
+	[ B]     ccbgssse067-daedinv.esm
+	[ C]     ccbgssse025-advdsgs.esm
+	[ D]     cceejsse005-cave.esm
+	[ E]     ccafdsse001-dwesanctuary.esm
+	[ F]     Unofficial Skyrim Special Edition Patch.esp
+	[10]     FISS.esp
+	[11]     Unofficial Skyrim Modders Patch.esp
+	[12]     SOSRaceMenu.esp
+	[13]     UIExtensions.esp
+	[14]     SkyHUD.esp
+	[15]     Ashes.esp
+	[16]     AI Overhaul.esp
+	[17]     018Auri.esp
+	[18]     Relationship Dialogue Overhaul.esp
+	[19]     RaceMenu.esp
+	[1A]     XPMSE.esp
+	[1B]     Hothtrooper44_ArmorCompilation.esp
+	[1C]     alternate start - live another life.esp
+	[1D]     Weapons Armor Clothing & Clutter Fixes.esp
+	[1E]     waccf_armor and clothing extension.esp
+	[1F]     UlfricShoutFix.esp
+	[20]     BPUFXelzazFollower.esp
+	[21]     Sacrosanct - Vampires of Skyrim.esp
+	[22]     Wyrmstooth.esp
+	[23]     arnima.esm
+	[24]     Skyrim Immersive Creatures Special Edition.esp
+	[25]     Audio Overhaul Skyrim.esp
+	[26]     Immersive Encounters.esp
+	[27]     RealisticWaterTwo - Resources.esm
+	[28]     RealisticWaterTwo.esp
+	[29]     Evolution.esp
+	[2A]     Better Vampire Weapons.esp
+	[2B]     ImGladYoureHere.esp
+	[2C]     Realistic-Voice.esp
+	[2D]     ORomance.esp
+	[2E]     OStimCommunityResource.esp
+	[2F]     SexLab_Solutions.esp
+	[30]     SLALAnimObjBillyy.esp
+	[31]     SkyUI_SE.esp
+	[32]     Occ_Skyrim_Tamriel.esp
+	[33]     Skyland Watercolor - Slow Green-RW2.esp
+	[34]     DustEffectsSSE.esp
+	[35]     Better Dynamic Snow SE.esp
+	[36]     BetterDynamicAsh-DisableRefs.esm
+	[37]     HLIORemi.esp
+	[38]     The Brotherhood of Old.esp
+	[39]     MoonAndStar_MAS.esp
+	[3A]     CollegeOfWinterholdImmersive.esp
+	[3B]     3DNPC.esp
+	[3C]     OCW_Obscure's_CollegeofWinterhold.esp
+	[3D]     Arcanum.esp
+	[3E]     SpellResearch.esp
+	[3F]     The Great Cities - Minor Cities and Towns.esp
+	[40]     The Great City of Solitude.esp
+	[41]     Enhanced Solitude SSE.esp
+	[42]     The Great Town of Karthwasten.esp
+	[43]     The Great Town of Shor's Stone.esp
+	[44]     The Great Village of Old Hroldan.esp
+	[45]     The Great Village of Mixwater Mill.esp
+	[46]     Resources - The Great Cities.esp
+	[47]     The Great Village of Kynesgrove.esp
+	[48]     JKs Skyrim.esp
+	[49]     COTN - Falkreath.esp
+	[4A]     COTN - Winterhold.esp
+	[4B]     The Great City of Winterhold v4.esp
+	[4C]     Fabled Forests.esp
+	[4D]     Landscape Fixes For Grass Mods.esp
+	[4E]     Whiterun Forest Borealis Lightweight.esp
+	[4F]     Landscape For Grass Mods -Immersive Citizens PATCH.esp
+	[50]     Veydosebrom Regions.esp
+	[51]     Lanterns Of Skyrim II.esm
+	[52]     0Kaidan.esp
+	[53]     Helgen Reborn.esp
+	[54]     Complete Alchemy & Cooking Overhaul.esp
+	[55]     RaceMenuPlugin.esp
+	[56]     DisableHDREffects.esp
+	[57]     AHZmoreHUD.esp
+	[58]     BSAssets.esm
+	[59]     BSHeartland.esm
+	[5A]     Wintersun - Faiths of Skyrim.esp
+	[5B]     Immersive Sounds - Compendium.esp
+	[5C]     Immersive Music.esp
+	[5D]     ISC WACCF Patch.esp
+	[5E]     BWB - Kaidan 2 Extra Dialogue.esp
+	[5F]     Kaidan - Immersive Features.esp
+	[60]     Ashe - Fire and Blood.esp
+	[61]     KhajiitWillFollow.esp
+	[62]     Unslaad.esm
+	[63]     AVExpansion.esp
+	[64]     Hothtrooper44_Armor_Ecksstra.esp
+	[65]     Summermyst - Enchantments of Skyrim.esp
+	[66]     Reliquary of Myth.esp
+	[67]     ApachiiHairMales.esm
+	[68]     Beards.esp
+	[69]     Brows.esp
+	[6A]     KS Hairdo's.esp
+	[6B]     TheEyesOfBeauty.esp
+	[6C]     castle volkihar redux sse 1.esp
+	[6D]     Ryn's Snazzy Last Vigil.esp
+	[6E]     RavenCastle.esp
+	[6F]     VolkiharMusic.esp
+	[70]     Gray Fox Cowl.esm
+	[71]     Convenient Carriages.esp
+	[72]     EU01SteedsofSkyrim.esp
+	[73]     Hellish Hounds.esp
+	[74]     SkyTEST-RealisticAnimals&Predators.esp
+	[75]     Attack Dogs.esp
+	[76]     JK's Markarth Outskirts.esp
+	[77]     JK's Whiterun's Outskirts.esp
+	[78]     JK's Riverfall Cottage.esp
+	[79]     man_DaedricShrines - The Great City of Solitude patch by Xtudo.esp
+	[7A]     Embers XD.esp
+	[7B]     fortdawnguardimmersive.esp
+	[7C]     WZTamrielic Culture.esp
+	[7D]     Tel Mithryn.esp
+	[7E]     Environs Master Plugin.esp
+	[7F]     RealNames - SSE Edition.esp
+	[80]     Zim's Improved Dremora.esp
+	[81]     Memorable Bounties - Witcher Inspired Quests.esp
+	[82]     NightmarePlane.esp
+	[83]     ADarkDestiny000.esp
+	[84]     The Tale of Tsatampra Xiros.esp
+	[85]     Painted Torment Final.esp
+	[86]     Agmer.esp
+	[87]     RSkyrimChildren.esm
+	[88]     RealNames - AFT Store Name.esp
+	[89]     DepthsOfSkyrim.esp
+	[8A]     hearthfireextended.esp
+	[8B]     Unmarked Locations Pack - All In One.esp
+	[8C]     Missives.esp
+	[8D]     ezPG.esp
+	[8E]     middenexpandedSSE.esp
+	[8F]     SkyrimReputation_SSE.esp
+	[90]     ezPG - Update.esp
+	[91]     SkyrimOutfitSystem.esp
+	[92]     Ordinator - Perks of Skyrim.esp
+	[93]     SunHelmSurvival.esp
+	[94]     EnhancedAIFramework.esm
+	[95]     OrganicFactions.esm
+	[96]     ForgottenCity.esp
+	[97]     OrganicFactionsExtension.esp
+	[98]     OldBlood.esp
+	[99]     dv01vampireclanwar.esm
+	[9A]     Coldhaven.esm
+	[9B]     echoesofthevale.esp
+	[9C]     TheBawbsWardenOfTheCoast.esp
+	[9D]     kinggathcreations_bard.esm
+	[9E]     GFoRR.esp
+	[9F]     GrandPaladinSE.esp
+	[A0]     GrimmerReaper.esp
+	[A1]     Inigo.esp
+	[A2]     RaceCompatibility.esm
+	[A3]     RaceCompatibilityUSKPOverride.esp
+	[A4]     Odin - Skyrim Magic Overhaul.esp
+	[A5]     summersetisles.esp
+	[A6]     SummersetFixes.esp
+	[A7]     Skyrim Extended Cut - Saints and Seducers.esp
+	[A8]     Darkend.esp
+	[A9]     WheelsOfLull.esp
+	[AA]     RealisticWaterTwo - Waves - Wyrmstooth.esp
+	[AB]     RRSC-HelgenReborn-Patch.esp
+	[AC]     NSV Spell Copies.esp
+	[AD]     OBIS SE.esp
+	[AE]     Immersive Weapons.esp
+	[AF]     Heroes of Yore.esp
+	[B0]     P1FlyingRing.esp
+	[B1]     ValhallaCombat.esp
+	[B2]     VioLens SE.esp
+	[B3]     SekiroCombat_II.esp
+	[B4]     Apocalypse - Magic of Skyrim.esp
+	[B5]     LostGrimoire.esp
+	[B6]     LostGrimoire-CCStaves-Patch.esp
+	[B7]     Spellsiphon.esp
+	[B8]     GIST soul trap.esp
+	[B9]     StrangeRunes.esp
+	[BA]     Triumvirate - Mage Archetypes.esp
+	[BB]     Moonlight Tales Mini.esp
+	[BC]     SeranaDialogAddon.esp
+	[BD]     Better Vampire NPCs.esp
+	[BE]     SacrosanctHarkonNerf.esp
+	[BF]     nwsFollowerFramework.esp
+	[C0]     GORE.esp
+	[C1]     AX ValSerano.esp
+	[C2]     AX ValSerano-Gore.esp
+	[C3]     Flint9.esp
+	[C4]     MiraakFollower.esp
+	[C5]     BPUFXelzazFollowerAE.esp
+	[C6]     k101Daegon.esp
+	[C7]     Lucien.esp
+	[C8]     Lux.esp
+	[C9]     NAT-ENB.esp
+	[CA]     Embers XD.esm
+	[CB]     TrueStormsSE.esp
+	[CC]     NAT-ENB GRIM patch.esp
+	[CD]     The Great Cities of JK's North - Patch.esp
+	[CE]     USSEP - The Great City of Solitude Patch.esp
+	[CF]     EU01SteedsofSkyrim_RemielPatch.esp
+	[D0]     EU01SteedsofSkyrimBrumaPatch.esp
+	[D1]     EU01SteedsofSkyrim_GorePatch.esp
+	[D2]     LostGrimoire-SurvivalMode-Patch.esp
+	[D3]     SLS.esp
+	[D4]     Great Cities of Jk's North - Convenient Carriages Rorikstead Patch.esp
+	[D5]     Ashe - Lux Patch.esp
+	[D6]     Cities of JK's North - Lux Winterhold Compatibility Patch.esp
+	[D7]     GarTM_CACO_Sacrosanct_Patch.esp
+	[D8]     valserano-ucowpatch.esp
+	[D9]     FNIS.esp
+	[DA]     DynDOLOD.esm
+	[DB]     DynDOLOD.esp
+	[FE:  0] ccbgssse002-exoticarrows.esl
+	[FE:  1] ccbgssse003-zombies.esl
+	[FE:  2] ccbgssse004-ruinsedge.esl
+	[FE:  3] ccbgssse005-goldbrand.esl
+	[FE:  4] ccbgssse006-stendarshammer.esl
+	[FE:  5] ccbgssse007-chrysamere.esl
+	[FE:  6] ccbgssse010-petdwarvenarmoredmudcrab.esl
+	[FE:  7] ccbgssse011-hrsarmrelvn.esl
+	[FE:  8] ccbgssse012-hrsarmrstl.esl
+	[FE:  9] ccbgssse014-spellpack01.esl
+	[FE:  A] ccbgssse019-staffofsheogorath.esl
+	[FE:  B] ccbgssse020-graycowl.esl
+	[FE:  C] ccbgssse021-lordsmail.esl
+	[FE:  D] ccmtysse001-knightsofthenine.esl
+	[FE:  E] ccqdrsse001-survivalmode.esl
+	[FE:  F] ccqdrsse002-firewood.esl
+	[FE: 10] ccbgssse018-shadowrend.esl
+	[FE: 11] ccbgssse035-petnhound.esl
+	[FE: 12] ccfsvsse001-backpacks.esl
+	[FE: 13] cceejsse002-tower.esl
+	[FE: 14] ccedhsse001-norjewel.esl
+	[FE: 15] ccvsvsse002-pets.esl
+	[FE: 16] ccbgssse037-curios.esl
+	[FE: 17] ccbgssse034-mntuni.esl
+	[FE: 18] ccbgssse045-hasedoki.esl
+	[FE: 19] ccbgssse008-wraithguard.esl
+	[FE: 1A] ccbgssse036-petbwolf.esl
+	[FE: 1B] ccffbsse001-imperialdragon.esl
+	[FE: 1C] ccmtysse002-ve.esl
+	[FE: 1D] ccbgssse043-crosselv.esl
+	[FE: 1E] ccvsvsse001-winter.esl
+	[FE: 1F] cceejsse003-hollow.esl
+	[FE: 20] ccbgssse038-bowofshadows.esl
+	[FE: 21] ccbgssse040-advobgobs.esl
+	[FE: 22] ccbgssse050-ba_daedric.esl
+	[FE: 23] ccbgssse052-ba_iron.esl
+	[FE: 24] ccbgssse054-ba_orcish.esl
+	[FE: 25] ccbgssse058-ba_steel.esl
+	[FE: 26] ccbgssse059-ba_dragonplate.esl
+	[FE: 27] ccbgssse061-ba_dwarven.esl
+	[FE: 28] ccpewsse002-armsofchaos.esl
+	[FE: 29] ccbgssse041-netchleather.esl
+	[FE: 2A] ccedhsse002-splkntset.esl
+	[FE: 2B] ccbgssse064-ba_elven.esl
+	[FE: 2C] ccbgssse063-ba_ebony.esl
+	[FE: 2D] ccbgssse062-ba_dwarvenmail.esl
+	[FE: 2E] ccbgssse060-ba_dragonscale.esl
+	[FE: 2F] ccbgssse056-ba_silver.esl
+	[FE: 30] ccbgssse055-ba_orcishscaled.esl
+	[FE: 31] ccbgssse053-ba_leather.esl
+	[FE: 32] ccbgssse051-ba_daedricmail.esl
+	[FE: 33] ccbgssse057-ba_stalhrim.esl
+	[FE: 34] ccbgssse066-staves.esl
+	[FE: 35] ccbgssse068-bloodfall.esl
+	[FE: 36] ccbgssse069-contest.esl
+	[FE: 37] ccvsvsse003-necroarts.esl
+	[FE: 38] ccvsvsse004-beafarmer.esl
+	[FE: 39] ccffbsse002-crossbowpack.esl
+	[FE: 3A] ccbgssse013-dawnfang.esl
+	[FE: 3B] ccrmssse001-necrohouse.esl
+	[FE: 3C] ccedhsse003-redguard.esl
+	[FE: 3D] cceejsse004-hall.esl
+	[FE: 3E] cckrtsse001_altar.esl
+	[FE: 3F] cccbhsse001-gaunt.esl
+	[FE: 40] _ResourcePack.esl
+	[FE: 41] Vanilla Script MicroOptimizations.esl
+	[FE: 42] Vanilla Scripts Enhanced.esl
+	[FE: 43] AHZmoreHUDInventory.esl
+	[FE: 44] SimplyOptimizedScripts.esl
+	[FE: 45] RMB SPID - Core Definitions.esp
+	[FE: 46] TheNewGentleman.esp
+	[FE: 47] IFPVDetector.esl
+	[FE: 48] Dynamic Activation Key.esp
+	[FE: 49] Navigator-NavFixes.esl
+	[FE: 4A] Purist's Vanilla Patch.esp
+	[FE: 4B] patchforpuristsandccfix.esp
+	[FE: 4C] Keytrace.esp
+	[FE: 4D] I4IconAddon.esp
+	[FE: 4E] WerewolfQuickMenu.esp
+	[FE: 4F] Skyrim Project Optimization - Full ESL Version.esm
+	[FE: 50] iWant Widgets.esl
+	[FE: 51] Unofficial Skyrim Creation Club Content Patch.esl
+	[FE: 52] RevsGameHooks.esm
+	[FE: 53] USMP - USCCCP patch.esp
+	[FE: 54] ImprovedLoadingScreenColors.esp
+	[FE: 55] TerrainHelper.esp
+	[FE: 56] USMP - AI Overhaul patch.esp
+	[FE: 57] USMP - RDO patch.esp
+	[FE: 58] QuestsAreInSkyrimUSSEP.esp
+	[FE: 59] BetterQuestObjectives.esp
+	[FE: 5A] Guard Dialogue Overhaul.esp
+	[FE: 5B] WACCF_VanillaOrcishWeapons.esp
+	[FE: 5C] WACCF_VanillaDaedricWeapons.esp
+	[FE: 5D] DwemerGatesNoRelock.esl
+	[FE: 5E] Skyrim Fixes Collection.esp
+	[FE: 5F] Jorrvaskr Vertical Hole Fix.esl
+	[FE: 60] CC Crossbows and Bolts - Tweaks and Enhancements.esp
+	[FE: 61] Rock Traps Trigger Fixes.esp
+	[FE: 62] EMISH - Dragon Crash Land Markers Fix.esp
+	[FE: 63] KeywordsFixed.esp
+	[FE: 64] AnthorDragonFix.esp
+	[FE: 65] Solitude Empty Landscape Fix.esp
+	[FE: 66] SolitudeLightHouseFix.esl
+	[FE: 67] EnchPeakValueModifierFix.esl
+	[FE: 68] StandingAmbusherFix.esl
+	[FE: 69] Gildergreen Fix.esp
+	[FE: 6A] First Person Camera Height Fix.esp
+	[FE: 6B] Staves On Self Fix.esp
+	[FE: 6C] Quest Journal Limit Bug Fixer.esp
+	[FE: 6D] race patch - ussep  - more first person body slots.esp
+	[FE: 6E] Vampire Eye Fix.esp
+	[FE: 6F] Old People Race to Elders.esp
+	[FE: 70] We Dont Float.esp
+	[FE: 71] allowProgressBugFix.esp
+	[FE: 72] Arcane Archer - Tweaks and Enhancements.esp
+	[FE: 73] BowOfShadowsFix.esp
+	[FE: 74] daedricfirefeet.esp
+	[FE: 75] Animals Swim.esp
+	[FE: 76] Proving Honor Companions Quest Progression Fix.esp
+	[FE: 77] SSoB.esp
+	[FE: 78] stuck on screen fix.esp
+	[FE: 79] Unaggressive Dragon Priests Fix.esp
+	[FE: 7A] zeroBountyHostilityFix.esp
+	[FE: 7B] Clear Shaders.esp
+	[FE: 7C] StalhrimSourceFix.esp
+	[FE: 7D] StealthKillDetectionFix.esp
+	[FE: 7E] AdoptionAndMovingFix.esp
+	[FE: 7F] ballistacrashfix.esp
+	[FE: 80] bleedoutFix.esp
+	[FE: 81] buy and sell torches.esp
+	[FE: 82] ChillwindDephts.esp
+	[FE: 83] defaultCubemapFix.esp
+	[FE: 84] Dragonsreach Conversation Fixes.esp
+	[FE: 85] Durak Teleport Fix.esp
+	[FE: 86] GeirmundPullChain.esp
+	[FE: 87] GhostBardsPlayGhostInstruments.esp
+	[FE: 88] Glowing Spider freeze Fix.esp
+	[FE: 89] Guardian Circle Fix.esp
+	[FE: 8A] KeeperCarcetteExpert.esp
+	[FE: 8B] MissingMercerWorkaround.esp
+	[FE: 8C] USSEP Carriage Seat Fix.esp
+	[FE: 8D] Nilheim.esp
+	[FE: 8E] No follow while talking.esp
+	[FE: 8F] OreVeinTextureFix.esp
+	[FE: 90] Quest Fixes.esp
+	[FE: 91] SeranaEyeFix.esp
+	[FE: 92] shalidor's maze fixes.esp
+	[FE: 93] SlowEffectFixes.esp
+	[FE: 94] SummersetBannerFix.esp
+	[FE: 95] TGtalkfix.esp
+	[FE: 96] ThunderboltImpactFix.esp
+	[FE: 97] TrinityRestoredKarliahGateFix.esp
+	[FE: 98] Twitching Plates Fix.esp
+	[FE: 99] Vanilla Yngvild Bugfixes.esp
+	[FE: 9A] Volkihar hostility fix.esp
+	[FE: 9B] WhirlwindSprintVoiceWorkaround.esp
+	[FE: 9C] WACCF_VanillaDragonPriestMasks.esp
+	[FE: 9D] WACCF_VanillaProjectiles.esp
+	[FE: 9E] WACCF - Elite Crossbows Patch.esp
+	[FE: 9F] SurvivalMode-WeaponSpeedPatch.esp
+	[FE: A0] Use Those Blankets.esp
